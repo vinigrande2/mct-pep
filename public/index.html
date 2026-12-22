@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCT – Mostra de Ciência e Tecnologia | IFSP Campus Presidente Epitácio</title>
+  <meta name="description" content="Portal da MCT do IFSP – Campus Presidente Epitácio: informações da edição atual, chamadas, orientações e histórico de anais publicados.">
+  <meta name="theme-color" content="#1e6b34">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Ao alterar CSS/JS, incremente ?v= (assets têm cache de 30 dias no Nginx). -->
+  <link rel="stylesheet" href="assets/style.css?v=20261222">
+  <script src="assets/app.js?v=20261222" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="MCT – página inicial">
+        <span class="brand-mark" aria-hidden="true">MCT</span>
+        <span class="brand-text">
+          <strong>Instituto Federal de São Paulo</strong>
+          <span>Campus Presidente Epitácio</span>
+        </span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#chamadas">Datas</a></li>
+          <li><a href="#orientacoes">Orientações</a></li>
+          <li><a href="#anais">Anais</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="container">
+        <p class="eyebrow">IFSP – Campus Presidente Epitácio</p>
+        <h1 id="titulo-hero">MCT – Mostra de Ciência e Tecnologia</h1>
+        <p class="lead">Espaço de divulgação dos projetos de ensino, pesquisa e extensão desenvolvidos por estudantes e servidores do campus e da comunidade regional.</p>
+        <p class="hero-actions">
+          <a class="btn btn-primary" href="#chamadas">Datas e chamadas</a>
+          <a class="btn btn-ghost" href="#anais">Consultar anais</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="sobre" class="section" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <h2 id="titulo-sobre">Sobre o evento</h2>
+        <div class="grid-2">
+          <p>A MCT reúne apresentações de trabalhos acadêmicos, oficinas, palestras e exposições, aproximando a produção científica e tecnológica do IFSP da comunidade de Presidente Epitácio e região.</p>
+          <p>Os trabalhos aprovados e apresentados são publicados nos anais de cada edição, disponíveis para consulta pública nesta página.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="chamadas" class="section section-alt" aria-labelledby="titulo-chamadas">
+      <div class="container">
+        <h2 id="titulo-chamadas">Datas e chamadas principais</h2>
+        <p class="muted">As datas da próxima edição serão divulgadas em edital próprio. Acompanhe esta página.</p>
+        <ol class="timeline">
+          <li><span class="tl-date">A divulgar</span><span class="tl-label">Publicação do edital e abertura das inscrições</span></li>
+          <li><span class="tl-date">A divulgar</span><span class="tl-label">Prazo final para submissão de resumos</span></li>
+          <li><span class="tl-date">A divulgar</span><span class="tl-label">Divulgação dos trabalhos aprovados</span></li>
+          <li><span class="tl-date">A divulgar</span><span class="tl-label">Realização da Mostra</span></li>
+          <li><span class="tl-date">A divulgar</span><span class="tl-label">Publicação dos anais</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="orientacoes" class="section" aria-labelledby="titulo-orientacoes">
+      <div class="container">
+        <h2 id="titulo-orientacoes">Orientações aos participantes</h2>
+        <ul class="cards-info">
+          <li class="info-card">
+            <h3>Submissão</h3>
+            <p>Siga o modelo de resumo indicado no edital vigente, respeitando o limite de autores e o prazo de envio.</p>
+          </li>
+          <li class="info-card">
+            <h3>Apresentação</h3>
+            <p>Chegue com antecedência ao local indicado e esteja preparado(a) para apresentar o trabalho no formato definido (pôster ou oral).</p>
+          </li>
+          <li class="info-card">
+            <h3>Certificados</h3>
+            <p>Os certificados de apresentação e participação são emitidos após o evento, conforme as regras do edital.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="anais" class="section section-alt" aria-labelledby="titulo-anais">
+      <div class="container">
+        <h2 id="titulo-anais">Anais publicados</h2>
+
+        <form class="filters" role="search" aria-label="Filtrar anais">
+          <div class="field field-grow">
+            <label for="busca">Buscar</label>
+            <input id="busca" name="q" type="search" placeholder="Tema, edição, ano, ISSN…" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="filtro-ano">Ano</label>
+            <select id="filtro-ano" name="ano">
+              <option value="">Todos os anos</option>
+            </select>
+          </div>
+          <div class="field field-action">
+            <button type="reset" class="btn btn-ghost" id="limpar">Limpar</button>
+          </div>
+        </form>
+
+        <p id="status" class="status" role="status" aria-live="polite">Carregando anais…</p>
+        <ul id="lista-anais" class="anais-grid" aria-labelledby="titulo-anais"></ul>
+
+        <noscript>
+          <p class="state state-error">É necessário habilitar o JavaScript para listar os anais. Os arquivos também podem ser acessados diretamente em <a href="anais/">anais/</a>.</p>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Instituto Federal de Educação, Ciência e Tecnologia de São Paulo</strong><br>
+      Campus Presidente Epitácio – Presidente Epitácio/SP</p>
+      <p><a href="https://pep.ifsp.edu.br/" rel="noopener">Site do campus</a></p>
+    </div>
+  </footer>
+</body>
+</html>

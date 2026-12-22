@@ -1,0 +1,33 @@
+# Sistema operacional
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporários e backups
+*.tmp
+*.temp
+*.bak
+*.orig
+*.log
+
+# Rascunhos locais
+rascunhos/
+drafts/
+*.rascunho.*
+*.draft.*
+public/anais/_rascunho*
+
+# Variáveis locais
+.env
+.env.*
+docker-compose.override.yml

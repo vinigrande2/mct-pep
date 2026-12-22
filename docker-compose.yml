@@ -1,0 +1,22 @@
+services:
+  mct-web:
+    image: nginx:alpine
+    container_name: mct-web
+    restart: unless-stopped
+    # Sem "ports": o acesso externo é feito exclusivamente pelo
+    # Nginx Proxy Manager, que alcança este container pela rede proxy_net.
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - proxy_net
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+networks:
+  proxy_net:
+    external: true

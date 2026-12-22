@@ -1,0 +1,18 @@
+[
+  {
+    "ano": 2026,
+    "edicao": "Exemplo – edição 2026",
+    "tema": "Ciência, tecnologia e sustentabilidade regional",
+    "resumo": "Registro de exemplo. Substitua pelos dados reais da edição e pelo PDF correspondente em public/anais/.",
+    "issn": "0000-0000",
+    "arquivo": "anais/mct-2026.pdf"
+  },
+  {
+    "ano": 2025,
+    "edicao": "Exemplo – edição 2025",
+    "tema": "Inovação e inclusão na educação profissional",
+    "resumo": "Registro de exemplo. Substitua pelos dados reais da edição e pelo PDF correspondente em public/anais/.",
+    "issn": "0000-0000",
+    "arquivo": "anais/mct-2025.pdf"
+  }
+]

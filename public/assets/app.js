@@ -60,7 +60,7 @@
         return item;
       })
       .sort(function (a, b) {
-        return b.ano - a.ano || b.edicao.localeCompare(a.edicao, "pt-BR", { numeric: true });
+        return b.ano - a.ano || a.edicao.localeCompare(b.edicao, "pt-BR", { numeric: true });
       });
   }
 

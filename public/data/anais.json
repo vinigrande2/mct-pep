@@ -1,18 +1,106 @@
 [
   {
     "ano": 2026,
-    "edicao": "Exemplo – edição 2026",
-    "tema": "Ciência, tecnologia e sustentabilidade regional",
-    "resumo": "Registro de exemplo. Substitua pelos dados reais da edição e pelo PDF correspondente em public/anais/.",
-    "issn": "0000-0000",
+    "edicao": "14ª edição",
+    "tema": "Ciência Delas",
+    "resumo": "Anais da 14ª Mostra Científica, Cultural e Tecnológica (MC²T), realizada em 30 de outubro de 2026, com resumos expandidos nas diversas áreas do conhecimento.",
+    "issn": "2675-9241",
     "arquivo": "anais/mct-2026.pdf"
   },
   {
     "ano": 2025,
-    "edicao": "Exemplo – edição 2025",
-    "tema": "Inovação e inclusão na educação profissional",
-    "resumo": "Registro de exemplo. Substitua pelos dados reais da edição e pelo PDF correspondente em public/anais/.",
-    "issn": "0000-0000",
+    "edicao": "13ª edição",
+    "tema": "Planeta Água: a cultura oceânica para enfrentar as mudanças climáticas no meu território",
+    "resumo": "Anais da 13ª Mostra Científica, Cultural e Tecnológica (MC²T), realizada de 15 a 17 de outubro de 2025 em integração com a SNCT, reunindo resumos expandidos e mostra cultural.",
+    "issn": "2675-9241",
     "arquivo": "anais/mct-2025.pdf"
+  },
+  {
+    "ano": 2025,
+    "edicao": "13ª edição – Adendo",
+    "tema": "Adendo aos Anais da MC²T 2025",
+    "resumo": "Publicação complementar (novembro de 2026) com a inclusão de resumo expandido aprovado e apresentado na MC²T 2025 na área de Ciências Exatas e da Terra.",
+    "issn": "2675-9241",
+    "arquivo": "anais/mct-2025-adendo.pdf"
+  },
+  {
+    "ano": 2024,
+    "edicao": "12ª edição",
+    "tema": "Biomas do Brasil: diversidade, saberes e tecnologias sociais",
+    "resumo": "Anais da 12ª Mostra Científica, Cultural e Tecnológica (MC²T), realizada em outubro de 2024 em integração com a 21ª SNCT, com resumos expandidos em seis grandes áreas do conhecimento.",
+    "issn": "2675-9241",
+    "arquivo": "anais/mct-2024.pdf"
+  },
+  {
+    "ano": 2023,
+    "edicao": "11ª edição",
+    "tema": "Ciências básicas para o desenvolvimento sustentável",
+    "resumo": "Anais da 11ª Mostra Científica, Cultural e Tecnológica (MC²T), integrada à SNCT 2023 com apoio CNPq/MCTI e parceria de escolas estaduais de Presidente Epitácio.",
+    "issn": "2675-9241",
+    "arquivo": "anais/mct-2023.pdf"
+  },
+  {
+    "ano": 2022,
+    "edicao": "10ª edição",
+    "tema": "Bicentenário da Independência: 200 anos de Ciência, Tecnologia e Inovação no Brasil",
+    "resumo": "Anais da Mostra Científica, Cultural e Tecnológica (MC²T) 2022, integrada à SNCT com apoio CNPq/MCTI e participação de estudantes da educação básica e do ensino superior.",
+    "issn": "2675-9241",
+    "arquivo": "anais/mct-2022.pdf"
+  },
+  {
+    "ano": 2021,
+    "edicao": "9ª edição",
+    "tema": "A transversalidade da ciência, tecnologia e inovações para o planeta",
+    "resumo": "Anais da MC²T 2021, integrada à SNCT com fomento CNPq/MCTI, contemplando apresentações orais, pôsteres e áudios, projetos integradores e mostra cultural.",
+    "issn": "2675-9241",
+    "arquivo": "anais/mct-2021.pdf"
+  },
+  {
+    "ano": 2020,
+    "edicao": "8ª edição",
+    "tema": "Mostra Científica, Cultural e Tecnológica – Edição Virtual",
+    "resumo": "Anais da VIII Mostra (22 de outubro de 2020), realizada em formato virtual durante a pandemia de Covid-19, com resumos expandidos, apresentações orais com Libras, pôsteres e mostra cultural.",
+    "issn": "",
+    "arquivo": "anais/mct-2020.pdf"
+  },
+  {
+    "ano": 2019,
+    "edicao": "7ª edição",
+    "tema": "Bioeconomia: Diversidade e Riqueza para o Desenvolvimento Sustentável",
+    "resumo": "Anais da VII Mostra Científica, Cultural e Tecnológica (2019), realizada concomitantemente à IX SNCT, nas modalidades apresentação oral de resumos expandidos, mostra de projetos e mostra cultural.",
+    "issn": "",
+    "arquivo": "anais/mct-2019.pdf"
+  },
+  {
+    "ano": 2018,
+    "edicao": "6ª edição",
+    "tema": "Ciência para a redução das desigualdades",
+    "resumo": "Anais da VI Mostra Científica, Cultural e Tecnológica (novembro de 2018), concomitante à VIII SNCT, nas modalidades apresentação oral de resumos expandidos, mostra de projetos e mostra cultural.",
+    "issn": "",
+    "arquivo": "anais/mct-2018.pdf"
+  },
+  {
+    "ano": 2017,
+    "edicao": "5ª edição",
+    "tema": "V Mostra Científica, Cultural e Tecnológica",
+    "resumo": "Anais da V Mostra (outubro de 2017), realizada concomitantemente à VII Semana Nacional de Ciência e Tecnologia, reunindo apresentações orais e mostra de projetos.",
+    "issn": "",
+    "arquivo": "anais/mct-2017.pdf"
+  },
+  {
+    "ano": 2016,
+    "edicao": "4ª edição",
+    "tema": "IV Mostra Científica, Cultural e Tecnológica",
+    "resumo": "Anais da IV Mostra (outubro de 2016), realizada concomitantemente à VI Semana Nacional de Ciência e Tecnologia, com trabalhos nas modalidades apresentação oral e mostra de projetos.",
+    "issn": "",
+    "arquivo": "anais/mct-2016.pdf"
+  },
+  {
+    "ano": 2015,
+    "edicao": "3ª edição",
+    "tema": "III Mostra Científica, Cultural e Tecnológica – Resumos Expandidos",
+    "resumo": "Coletânea de resumos expandidos apresentados de 14 a 16 de outubro de 2015 na III Mostra do IFSP – Campus Presidente Epitácio, com apoio do CNPq.",
+    "issn": "",
+    "arquivo": "anais/mct-2015.pdf"
   }
 ]

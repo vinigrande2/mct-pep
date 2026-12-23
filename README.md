@@ -1,6 +1,6 @@
 # Portal MCT – IFSP Campus Presidente Epitácio
 
-Portal estático (HTML + CSS + JavaScript puros) da **MCT**, servido por `nginx:alpine` em Docker.
+Portal estático (HTML + CSS + JavaScript puros) da **Mostra Científica, Cultural e Tecnológica (MCT / MC²T)**, servido por `nginx:alpine` em Docker.
 Substitui a instância legada em WordPress/PHP 5 (`pep2.ifsp.edu.br/mct/`).
 
 ```
@@ -11,7 +11,7 @@ Substitui a instância legada em WordPress/PHP 5 (`pep2.ifsp.edu.br/mct/`).
     ├── index.html
     ├── assets/             # style.css, app.js, favicon.svg
     ├── data/anais.json     # índice dos anais (sem cache)
-    └── anais/              # PDFs dos anais
+    └── anais/              # PDFs dos anais (edições 2015–2026)
 ```
 
 ## 1. Subir o serviço
@@ -49,10 +49,10 @@ Alterações em `public/` são servidas imediatamente (volume montado, sem rebui
    ```json
    {
      "ano": 2027,
-     "edicao": "12ª edição",
+     "edicao": "15ª edição",
      "tema": "Tema da edição",
      "resumo": "Breve descrição exibida no card e usada na busca.",
-     "issn": "1234-5678",
+     "issn": "2675-9241",
      "arquivo": "anais/mct-2027.pdf"
    }
    ```
@@ -67,6 +67,8 @@ Alterações em `public/` são servidas imediatamente (volume montado, sem rebui
 4. Pronto — `anais.json` é servido com `no-cache`, então a atualização aparece no próximo acesso.
 
 > **Importante:** PDFs, imagens, CSS e JS têm cache de 30 dias. Para substituir um PDF já publicado, use **novo nome de arquivo** (ex.: `mct-2027-v2.pdf`). Ao alterar `style.css`/`app.js`, incremente o `?v=` em `index.html`.
+>
+> **Nota sobre Git:** os 13 PDFs já incluídos em `public/anais/` somam ~430 MB (maior arquivo: ~70 MB). Caso versione o repositório em um servidor Git remoto, considere usar Git LFS para `public/anais/*.pdf` ou transferir os PDFs diretamente ao servidor via `rsync`/`scp`.
 
 Para editar os textos da edição atual (sobre, datas, orientações), altere diretamente `public/index.html`.
 
@@ -101,7 +103,7 @@ Links antigos para PDFs (`/mct/wp-content/uploads/...`) também cairão na pági
 
 - [ ] `proxy_net` existe e o NPM está conectado a ela
 - [ ] `docker compose up -d` → `mct-web` em estado *healthy*; `nginx -t` OK
-- [ ] `anais.json` validado e PDFs reais copiados para `public/anais/` (remover registros de exemplo e ISSN `0000-0000`)
+- [x] `anais.json` validado e os 13 PDFs reais (2015–2026 + Adendo 2025) copiados para `public/anais/`
 - [ ] DNS `mct.pep3.ifsp.edu.br` → `10.117.50.98`
 - [ ] Proxy Host + certificado SSL no NPM; HTTPS respondendo
 - [ ] Busca, filtro por ano e links de PDF testados em desktop e celular

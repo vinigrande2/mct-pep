@@ -96,6 +96,93 @@ As regras abaixo cobrem **todos os links citados nos relatórios do CNPq** (Proc
 
 > **Observação:** as URLs legadas `/mct/index.php/submissao-de-trabalhos` e `/mct/index.php/programacao-mc2t` apontam para a edição 2026 (mais recente), e ambas as páginas exibem um aviso/link em destaque no topo para acessar diretamente as versões de **2025 (CNPq)**.
 
+### Tabela de mapeamento de links (`pep2.ifsp.edu.br/mct*` → `mct.pep3.ifsp.edu.br`)
+
+#### Links citados diretamente nos relatórios do CNPq (Processo `421759/2025-9`)
+
+| Origem (`pep2.ifsp.edu.br`) | Destino (`mct.pep3.ifsp.edu.br`) | Observação |
+| --- | --- | --- |
+| `https://pep2.ifsp.edu.br/mct/` | `https://mct.pep3.ifsp.edu.br/` | Portal principal (com destaque para 2026 e 2025) |
+| `https://pep2.ifsp.edu.br/mct2025/` | `https://mct.pep3.ifsp.edu.br/2025/` | Página completa da 13ª MC²T (2025) |
+| `https://pep2.ifsp.edu.br/mct/index.php/submissao-de-trabalhos` | `https://mct.pep3.ifsp.edu.br/2026/submissao.html` | Contém aviso no topo com link direto para `/2025/submissao.html` |
+| `https://pep2.ifsp.edu.br/mct/index.php/programacao-mc2t` | `https://mct.pep3.ifsp.edu.br/2026/programacao-mc2t.html` | Contém aviso no topo com link direto para `/2025/programacao-mc2t.html` |
+| `https://pep2.ifsp.edu.br/mct/index.php/resumos-expandidos` | `https://mct.pep3.ifsp.edu.br/#anais` | Acervo completo de Anais (2015–2026 + Adendo 2025) |
+| `https://pep2.ifsp.edu.br/mct/wp-content/uploads/2025/12/Anais_17_12_2025_pagenumber.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2025.pdf` | Anais da 13ª MC²T (2025) |
+| `https://pep2.ifsp.edu.br/mct/wp-content/uploads/2026/11/Adendo-aos-anais-da-Mc2T-2025.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2025-adendo.pdf` | Adendo aos Anais da MC²T 2025 |
+| `https://pep2.ifsp.edu.br/mct2025/wp-content/uploads/2025/10/Programa%C3%A7%C3%A3o_geral.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/programacao-geral-mc2t-2025.pdf` | Programação Geral (35 sessões da 13ª MC²T) |
+| `http://eventos.pep2.ifsp.edu.br/evento/SNCT/8/programacao` *(subdomínio eventos)* | `https://mct.pep3.ifsp.edu.br/2025/programacao-snct.html` | Espelho estático da 22ª SNCT (53 atividades + Mostra Cultural + PDF) |
+
+#### Páginas da Edição 2025 (`/mct2025/`)
+
+| Origem (`pep2.ifsp.edu.br`) | Destino (`mct.pep3.ifsp.edu.br`) |
+| --- | --- |
+| `https://pep2.ifsp.edu.br/mct2025/` | `https://mct.pep3.ifsp.edu.br/2025/` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/submissao-de-trabalhos` | `https://mct.pep3.ifsp.edu.br/2025/submissao.html` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/programacao-mc2t` | `https://mct.pep3.ifsp.edu.br/2025/programacao-mc2t.html` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/programacao-snct` | `https://mct.pep3.ifsp.edu.br/2025/programacao-snct.html` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/resumos-expandidos` | `https://mct.pep3.ifsp.edu.br/#anais` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/organizacao` | `https://mct.pep3.ifsp.edu.br/2025/#organizacao` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/certificados` | `https://mct.pep3.ifsp.edu.br/2025/#certificados` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/competicoes` | `https://mct.pep3.ifsp.edu.br/2025/#competicoes` |
+| `https://pep2.ifsp.edu.br/mct2025/index.php/submissao-de-atividades-snct` | `https://mct.pep3.ifsp.edu.br/2025/#submissao-snct` |
+| `https://pep2.ifsp.edu.br/mct2025/*` *(catch-all restante)* | `https://mct.pep3.ifsp.edu.br/2025/` |
+
+#### Páginas da Edição 2026 (`/mct/`)
+
+| Origem (`pep2.ifsp.edu.br`) | Destino (`mct.pep3.ifsp.edu.br`) |
+| --- | --- |
+| `https://pep2.ifsp.edu.br/mct/` | `https://mct.pep3.ifsp.edu.br/` |
+| `https://pep2.ifsp.edu.br/mct/index.php/submissao-de-trabalhos` | `https://mct.pep3.ifsp.edu.br/2026/submissao.html` |
+| `https://pep2.ifsp.edu.br/mct/index.php/programacao-mc2t` | `https://mct.pep3.ifsp.edu.br/2026/programacao-mc2t.html` |
+| `https://pep2.ifsp.edu.br/mct/index.php/programacao-snct` | `https://mct.pep3.ifsp.edu.br/2026/programacao-snct.html` |
+| `https://pep2.ifsp.edu.br/mct/index.php/resumos-expandidos` | `https://mct.pep3.ifsp.edu.br/#anais` |
+| `https://pep2.ifsp.edu.br/mct/index.php/organizacao` | `https://mct.pep3.ifsp.edu.br/2026/#organizacao` |
+| `https://pep2.ifsp.edu.br/mct/index.php/certificados` | `https://mct.pep3.ifsp.edu.br/2026/#certificados` |
+| `https://pep2.ifsp.edu.br/mct/index.php/submissao-de-atividades-snct` | `https://mct.pep3.ifsp.edu.br/2026/#submissao-snct` |
+| `https://pep2.ifsp.edu.br/mct/index.php/contato` | `https://mct.pep3.ifsp.edu.br/#contato` |
+| `https://pep2.ifsp.edu.br/mct/*` *(catch-all restante)* | `https://mct.pep3.ifsp.edu.br/` |
+
+#### Arquivos e documentos de 2025 e 2026 (`wp-content/uploads/`)
+
+Nos redirecionamentos abaixo, os arquivos de 2025 aceitam tanto `/mct/` quanto `/mct2025/` como prefixo, e tanto a forma com acento quanto percent-encoded.
+
+| Origem (`pep2.ifsp.edu.br`) | Destino (`mct.pep3.ifsp.edu.br`) |
+| --- | --- |
+| `.../mct[2025]/wp-content/uploads/2026/11/Anais-da-Mostra-2026.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2026.pdf` |
+| `.../mct[2025]/wp-content/uploads/2026/11/Adendo-aos-anais-da-Mc2T-2025.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2025-adendo.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/12/Anais_17_12_2025_pagenumber.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/10/Programação_geral.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/programacao-geral-mc2t-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/10/Administração_cronograma_MCT.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-administracao-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/10/Indústria_cronograma_MCT.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-industria-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/10/Informática_cronograma_MCT.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-informatica-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/10/Letras_cronograma_MCT.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-letras-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/10/Pedagogia_cronograma_MCT.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-pedagogia-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/10/Química_cronograma_MCT.pdf` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-quimica-2025.pdf` |
+| `.../mct[2025]/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC²T.docx` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.docx` |
+| `.../mct[2025]/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC²T.odt` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.odt` |
+| `.../mct[2025]/wp-content/uploads/2025/07/2025_Modelo-da-Apresentação-Oral-para-a-MC²T.pptx` | `https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-apresentacao-oral-mc2t-2025.pptx` |
+| `.../mct/wp-content/uploads/2026/08/2026_Modelo-de-Resumo-da-MC²T_final-1.docx` | `https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-resumo-mc2t-2026.docx` |
+| `.../mct/wp-content/uploads/2026/08/2026_Modelo-da-Apresentação-Oral-para-a-MC²T.pptx` | `https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-apresentacao-oral-mc2t-2026.pptx` |
+
+#### Anais anteriores (2015–2024) — opcional
+
+Estes PDFs já existem em `public/anais/`; caso queira preservar também links externos diretos para anais antigos (atualmente eles caem no catch-all da página inicial se não houver regra específica):
+
+| Origem (`pep2.ifsp.edu.br/mct[2025]/wp-content/uploads/...`) | Destino (`mct.pep3.ifsp.edu.br`) |
+| --- | --- |
+| `.../2025/03/Edição-2024-–-Anais-da-Mostra-Científica-Cultural-e-Tecnológica_Versão-Final.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2024.pdf` |
+| `.../2024/04/ANAIS-MCCT-2023-final.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2023.pdf` |
+| `.../2023/05/ANAIS-MCCT-2022-completo.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2022.pdf` |
+| `.../2021/12/Anais-MCCT-2021.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2021.pdf` |
+| `.../2020/12/Anais-MCCT-2020.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2020.pdf` |
+| `.../2020/06/Anais-Mostra-2019.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2019.pdf` |
+| `.../2019/09/Anais-da-VI-Mostra-Científica-Cultural-e-Tecnológica-2018.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2018.pdf` |
+| `.../2019/09/Anais-da-V-Mostra-Científica-Cultural-e-Tecnológica-2017.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2017.pdf` |
+| `.../2019/09/Anais-da-IV-Mostra-Científica-Cultural-e-Tecnológica-2016.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2016.pdf` |
+| `.../2019/09/Anais-da-III-Mostra-Científica-Cultural-e-Tecnológica-2015.pdf` | `https://mct.pep3.ifsp.edu.br/anais/mct-2015.pdf` |
+
+> As 3 portarias e 2 notícias institucionais citadas no relatório do CNPq estão hospedadas em `pep.ifsp.edu.br` (não em `pep2.ifsp.edu.br`) e continuam linkadas diretamente na página da edição 2025.
+
 **Opção A – servidor legado Apache/WordPress** (`.htaccess` na raiz do `pep2`, *antes* do bloco `# BEGIN WordPress`):
 
 ```apache

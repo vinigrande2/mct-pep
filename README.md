@@ -164,9 +164,9 @@ Nos redirecionamentos abaixo, os arquivos de 2025 aceitam tanto `/mct/` quanto `
 | `.../mct/wp-content/uploads/2026/08/2026_Modelo-de-Resumo-da-MC²T_final-1.docx` | `https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-resumo-mc2t-2026.docx` |
 | `.../mct/wp-content/uploads/2026/08/2026_Modelo-da-Apresentação-Oral-para-a-MC²T.pptx` | `https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-apresentacao-oral-mc2t-2026.pptx` |
 
-#### Anais anteriores (2015–2024) — opcional
+#### Anais anteriores (2015–2024)
 
-Estes PDFs já existem em `public/anais/`; caso queira preservar também links externos diretos para anais antigos (atualmente eles caem no catch-all da página inicial se não houver regra específica):
+Estes PDFs já existem em `public/anais/` e também estão cobertos por regras específicas nas Opções A e B abaixo:
 
 | Origem (`pep2.ifsp.edu.br/mct[2025]/wp-content/uploads/...`) | Destino (`mct.pep3.ifsp.edu.br`) |
 | --- | --- |
@@ -188,56 +188,72 @@ Estes PDFs já existem em `public/anais/`; caso queira preservar também links e
 ```apache
 RewriteEngine On
 
-# --- Anais (uploads de /mct/ e /mct2025/) ---
+# --- Anais 2025 e 2026 (uploads de /mct/ e /mct2025/) ---
 RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/12/Anais_17_12_2025_pagenumber\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2025.pdf [R=301,L,NC]
 RewriteRule ^mct(?:2025)?/wp-content/uploads/2026/11/Adendo-aos-anais-da-Mc2T-2025\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2025-adendo.pdf [R=301,L,NC]
 RewriteRule ^mct(?:2025)?/wp-content/uploads/2026/11/Anais-da-Mostra-2026\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2026.pdf [R=301,L,NC]
 
+# --- Anais anteriores (2015-2024) ---
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/03/Edi[^/]+-2024-[^/]+-Anais-[^/]+\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2024.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2024/04/ANAIS-MCCT-2023-final\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2023.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2023/05/ANAIS-MCCT-2022-completo\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2022.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2021/12/Anais-MCCT-2021\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2021.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2020/12/Anais-MCCT-2020\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2020.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2020/06/Anais-Mostra-2019\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2019.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-VI-Mostra-[^/]+-2018\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2018.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-V-Mostra-[^/]+-2017\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2017.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-IV-Mostra-[^/]+-2016\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2016.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-III-Mostra-[^/]+-2015\.pdf$ https://mct.pep3.ifsp.edu.br/anais/mct-2015.pdf [R=301,L,NC]
+
 # --- Programação e cronogramas de 2025 ---
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Programa(?:%C3%A7%C3%A3o|ção)_geral\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/programacao-geral-mc2t-2025.pdf [R=301,L,NC]
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Administra(?:%C3%A7%C3%A3o|ção)_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-administracao-2025.pdf [R=301,L,NC]
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Ind(?:%C3%BA|ú)stria_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-industria-2025.pdf [R=301,L,NC]
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Inform(?:%C3%A1|á)tica_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-informatica-2025.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Programa[^/]+_geral\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/programacao-geral-mc2t-2025.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Administra[^/]+_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-administracao-2025.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Ind[^/]+stria_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-industria-2025.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Inform[^/]+tica_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-informatica-2025.pdf [R=301,L,NC]
 RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Letras_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-letras-2025.pdf [R=301,L,NC]
 RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Pedagogia_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-pedagogia-2025.pdf [R=301,L,NC]
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Qu(?:%C3%AD|í)mica_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-quimica-2025.pdf [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/10/Qu[^/]+mica_cronograma_MCT\.pdf$ https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-quimica-2025.pdf [R=301,L,NC]
 
 # --- Modelos de 2025 ---
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC(?:%C2%B2|²)T\.docx$ https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.docx [R=301,L,NC]
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC(?:%C2%B2|²)T\.odt$ https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.odt [R=301,L,NC]
-RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-da-Apresenta(?:%C3%A7%C3%A3o|ção)-Oral-para-a-MC(?:%C2%B2|²)T\.pptx$ https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-apresentacao-oral-mc2t-2025.pptx [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC[^/]+T\.docx$ https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.docx [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC[^/]+T\.odt$ https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.odt [R=301,L,NC]
+RewriteRule ^mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-da-Apresenta[^/]+-Oral-para-a-MC[^/]+T\.pptx$ https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-apresentacao-oral-mc2t-2025.pptx [R=301,L,NC]
 
 # --- Modelos de 2026 ---
-RewriteRule ^mct/wp-content/uploads/2026/08/2026_Modelo-de-Resumo-da-MC(?:%C2%B2|²)T_final-1\.docx$ https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-resumo-mc2t-2026.docx [R=301,L,NC]
-RewriteRule ^mct/wp-content/uploads/2026/08/2026_Modelo-da-Apresenta(?:%C3%A7%C3%A3o|ção)-Oral-para-a-MC(?:%C2%B2|²)T\.pptx$ https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-apresentacao-oral-mc2t-2026.pptx [R=301,L,NC]
+RewriteRule ^mct/wp-content/uploads/2026/08/2026_Modelo-de-Resumo-da-MC[^/]+T_final-1\.docx$ https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-resumo-mc2t-2026.docx [R=301,L,NC]
+RewriteRule ^mct/wp-content/uploads/2026/08/2026_Modelo-da-Apresenta[^/]+-Oral-para-a-MC[^/]+T\.pptx$ https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-apresentacao-oral-mc2t-2026.pptx [R=301,L,NC]
 
 # --- Páginas da edição 2025 (/mct2025/) ---
-RewriteRule ^mct2025/index\.php/submissao-de-trabalhos/?$ https://mct.pep3.ifsp.edu.br/2025/submissao.html [R=301,L]
-RewriteRule ^mct2025/index\.php/programacao-mc2t/?$ https://mct.pep3.ifsp.edu.br/2025/programacao-mc2t.html [R=301,L]
-RewriteRule ^mct2025/index\.php/programacao-snct/?$ https://mct.pep3.ifsp.edu.br/2025/programacao-snct.html [R=301,L]
-RewriteRule ^mct2025/index\.php/resumos-expandidos/?$ https://mct.pep3.ifsp.edu.br/#anais [R=301,L,NE]
-RewriteRule ^mct2025/index\.php/organizacao/?$ https://mct.pep3.ifsp.edu.br/2025/#organizacao [R=301,L,NE]
-RewriteRule ^mct2025/index\.php/certificados/?$ https://mct.pep3.ifsp.edu.br/2025/#certificados [R=301,L,NE]
-RewriteRule ^mct2025/index\.php/competicoes/?$ https://mct.pep3.ifsp.edu.br/2025/#competicoes [R=301,L,NE]
-RewriteRule ^mct2025/index\.php/submissao-de-atividades-snct/?$ https://mct.pep3.ifsp.edu.br/2025/#submissao-snct [R=301,L,NE]
-RewriteRule ^mct2025(/.*)?$ https://mct.pep3.ifsp.edu.br/2025/ [R=301,L]
+RewriteRule ^mct2025(?:/index\.php)?/submissao-de-trabalhos/?$ https://mct.pep3.ifsp.edu.br/2025/submissao.html [R=301,L,NC]
+RewriteRule ^mct2025(?:/index\.php)?/programacao-mc2t/?$ https://mct.pep3.ifsp.edu.br/2025/programacao-mc2t.html [R=301,L,NC]
+RewriteRule ^mct2025(?:/index\.php)?/programacao-snct/?$ https://mct.pep3.ifsp.edu.br/2025/programacao-snct.html [R=301,L,NC]
+RewriteRule ^mct2025(?:/index\.php)?/resumos-expandidos/?$ https://mct.pep3.ifsp.edu.br/#anais [R=301,L,NE,NC]
+RewriteRule ^mct2025(?:/index\.php)?/organizacao/?$ https://mct.pep3.ifsp.edu.br/2025/#organizacao [R=301,L,NE,NC]
+RewriteRule ^mct2025(?:/index\.php)?/certificados/?$ https://mct.pep3.ifsp.edu.br/2025/#certificados [R=301,L,NE,NC]
+RewriteRule ^mct2025(?:/index\.php)?/competicoes/?$ https://mct.pep3.ifsp.edu.br/2025/#competicoes [R=301,L,NE,NC]
+RewriteRule ^mct2025(?:/index\.php)?/submissao-de-atividades-snct/?$ https://mct.pep3.ifsp.edu.br/2025/#submissao-snct [R=301,L,NE,NC]
 
 # --- Páginas da edição 2026 (/mct/) ---
-RewriteRule ^mct/index\.php/submissao-de-trabalhos/?$ https://mct.pep3.ifsp.edu.br/2026/submissao.html [R=301,L]
-RewriteRule ^mct/index\.php/programacao-mc2t/?$ https://mct.pep3.ifsp.edu.br/2026/programacao-mc2t.html [R=301,L]
-RewriteRule ^mct/index\.php/programacao-snct/?$ https://mct.pep3.ifsp.edu.br/2026/programacao-snct.html [R=301,L]
-RewriteRule ^mct/index\.php/resumos-expandidos/?$ https://mct.pep3.ifsp.edu.br/#anais [R=301,L,NE]
-RewriteRule ^mct/index\.php/organizacao/?$ https://mct.pep3.ifsp.edu.br/2026/#organizacao [R=301,L,NE]
-RewriteRule ^mct/index\.php/certificados/?$ https://mct.pep3.ifsp.edu.br/2026/#certificados [R=301,L,NE]
-RewriteRule ^mct/index\.php/submissao-de-atividades-snct/?$ https://mct.pep3.ifsp.edu.br/2026/#submissao-snct [R=301,L,NE]
-RewriteRule ^mct/index\.php/contato/?$ https://mct.pep3.ifsp.edu.br/#contato [R=301,L,NE]
-RewriteRule ^mct(/.*)?$ https://mct.pep3.ifsp.edu.br/ [R=301,L]
+RewriteRule ^mct(?:/index\.php)?/submissao-de-trabalhos/?$ https://mct.pep3.ifsp.edu.br/2026/submissao.html [R=301,L,NC]
+RewriteRule ^mct(?:/index\.php)?/programacao-mc2t/?$ https://mct.pep3.ifsp.edu.br/2026/programacao-mc2t.html [R=301,L,NC]
+RewriteRule ^mct(?:/index\.php)?/programacao-snct/?$ https://mct.pep3.ifsp.edu.br/2026/programacao-snct.html [R=301,L,NC]
+RewriteRule ^mct(?:/index\.php)?/resumos-expandidos/?$ https://mct.pep3.ifsp.edu.br/#anais [R=301,L,NE,NC]
+RewriteRule ^mct(?:/index\.php)?/organizacao/?$ https://mct.pep3.ifsp.edu.br/2026/#organizacao [R=301,L,NE,NC]
+RewriteRule ^mct(?:/index\.php)?/certificados/?$ https://mct.pep3.ifsp.edu.br/2026/#certificados [R=301,L,NE,NC]
+RewriteRule ^mct(?:/index\.php)?/submissao-de-atividades-snct/?$ https://mct.pep3.ifsp.edu.br/2026/#submissao-snct [R=301,L,NE,NC]
+RewriteRule ^mct(?:/index\.php)?/contato/?$ https://mct.pep3.ifsp.edu.br/#contato [R=301,L,NE,NC]
+
+# --- Catch-alls (sempre por último) ---
+RewriteRule ^mct2025(?:/.*)?$ https://mct.pep3.ifsp.edu.br/2025/ [R=301,L,NC]
+RewriteRule ^mct(?:/.*)?$ https://mct.pep3.ifsp.edu.br/ [R=301,L,NC]
 ```
 
 **Opção B – `pep2` atrás de Nginx / NPM** (Proxy Host `pep2.ifsp.edu.br` → aba *Advanced*):
 
+> **Atenção:** **não** utilize `location ^~ /mct` nem `location ^~ /mct2025` junto das regras abaixo. No Nginx, o modificador `^~` interrompe imediatamente a avaliação de todas as regras regex (`location ~*`), fazendo todos os links de PDFs, modelos e páginas caírem direto no catch-all. Todas as regras abaixo usam `location ~*` (100% ASCII com `[^/]+` nos trechos acentuados/sobrescritos) e os catch-alls ficam obrigatoriamente por **último**. Caso já tenha testado com `301`, use `curl -sI` ou uma janela anônima para evitar o cache antigo do navegador.
+
 ```nginx
-# --- Anais (uploads de /mct/ e /mct2025/) ---
+# --- Anais 2025 e 2026 (uploads de /mct/ e /mct2025/) ---
 location ~* ^/mct(?:2025)?/wp-content/uploads/2025/12/Anais_17_12_2025_pagenumber\.pdf$ {
     return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2025.pdf;
 }
@@ -248,17 +264,49 @@ location ~* ^/mct(?:2025)?/wp-content/uploads/2026/11/Anais-da-Mostra-2026\.pdf$
     return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2026.pdf;
 }
 
+# --- Anais anteriores (2015-2024) ---
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/03/Edi[^/]+-2024-[^/]+-Anais-[^/]+\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2024.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2024/04/ANAIS-MCCT-2023-final\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2023.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2023/05/ANAIS-MCCT-2022-completo\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2022.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2021/12/Anais-MCCT-2021\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2021.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2020/12/Anais-MCCT-2020\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2020.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2020/06/Anais-Mostra-2019\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2019.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-VI-Mostra-[^/]+-2018\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2018.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-V-Mostra-[^/]+-2017\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2017.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-IV-Mostra-[^/]+-2016\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2016.pdf;
+}
+location ~* ^/mct(?:2025)?/wp-content/uploads/2019/09/Anais-da-III-Mostra-[^/]+-2015\.pdf$ {
+    return 301 https://mct.pep3.ifsp.edu.br/anais/mct-2015.pdf;
+}
+
 # --- Programação e cronogramas de 2025 ---
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Programa(?:%C3%A7%C3%A3o|ção)_geral\.pdf$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Programa[^/]+_geral\.pdf$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/programacao-geral-mc2t-2025.pdf;
 }
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Administra(?:%C3%A7%C3%A3o|ção)_cronograma_MCT\.pdf$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Administra[^/]+_cronograma_MCT\.pdf$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-administracao-2025.pdf;
 }
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Ind(?:%C3%BA|ú)stria_cronograma_MCT\.pdf$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Ind[^/]+stria_cronograma_MCT\.pdf$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-industria-2025.pdf;
 }
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Inform(?:%C3%A1|á)tica_cronograma_MCT\.pdf$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Inform[^/]+tica_cronograma_MCT\.pdf$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-informatica-2025.pdf;
 }
 location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Letras_cronograma_MCT\.pdf$ {
@@ -267,48 +315,50 @@ location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Letras_cronograma_MCT\.pdf
 location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Pedagogia_cronograma_MCT\.pdf$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-pedagogia-2025.pdf;
 }
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Qu(?:%C3%AD|í)mica_cronograma_MCT\.pdf$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/10/Qu[^/]+mica_cronograma_MCT\.pdf$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/cronograma-quimica-2025.pdf;
 }
 
 # --- Modelos de 2025 e 2026 ---
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC(?:%C2%B2|²)T\.docx$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC[^/]+T\.docx$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.docx;
 }
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC(?:%C2%B2|²)T\.odt$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-de-Resumo-da-MC[^/]+T\.odt$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-resumo-mc2t-2025.odt;
 }
-location ~* ^/mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-da-Apresenta(?:%C3%A7%C3%A3o|ção)-Oral-para-a-MC(?:%C2%B2|²)T\.pptx$ {
+location ~* ^/mct(?:2025)?/wp-content/uploads/2025/07/2025_Modelo-da-Apresenta[^/]+-Oral-para-a-MC[^/]+T\.pptx$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2025/modelo-apresentacao-oral-mc2t-2025.pptx;
 }
-location ~* ^/mct/wp-content/uploads/2026/08/2026_Modelo-de-Resumo-da-MC(?:%C2%B2|²)T_final-1\.docx$ {
+location ~* ^/mct/wp-content/uploads/2026/08/2026_Modelo-de-Resumo-da-MC[^/]+T_final-1\.docx$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-resumo-mc2t-2026.docx;
 }
-location ~* ^/mct/wp-content/uploads/2026/08/2026_Modelo-da-Apresenta(?:%C3%A7%C3%A3o|ção)-Oral-para-a-MC(?:%C2%B2|²)T\.pptx$ {
+location ~* ^/mct/wp-content/uploads/2026/08/2026_Modelo-da-Apresenta[^/]+-Oral-para-a-MC[^/]+T\.pptx$ {
     return 301 https://mct.pep3.ifsp.edu.br/arquivos/2026/modelo-apresentacao-oral-mc2t-2026.pptx;
 }
 
 # --- Páginas da edição 2025 (/mct2025/) ---
-location ~ ^/mct2025/index\.php/submissao-de-trabalhos/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/submissao.html; }
-location ~ ^/mct2025/index\.php/programacao-mc2t/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/programacao-mc2t.html; }
-location ~ ^/mct2025/index\.php/programacao-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/programacao-snct.html; }
-location ~ ^/mct2025/index\.php/resumos-expandidos/?$ { return 301 https://mct.pep3.ifsp.edu.br/#anais; }
-location ~ ^/mct2025/index\.php/organizacao/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#organizacao; }
-location ~ ^/mct2025/index\.php/certificados/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#certificados; }
-location ~ ^/mct2025/index\.php/competicoes/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#competicoes; }
-location ~ ^/mct2025/index\.php/submissao-de-atividades-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#submissao-snct; }
-location ^~ /mct2025 { return 301 https://mct.pep3.ifsp.edu.br/2025/; }
+location ~* ^/mct2025(?:/index\.php)?/submissao-de-trabalhos/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/submissao.html; }
+location ~* ^/mct2025(?:/index\.php)?/programacao-mc2t/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/programacao-mc2t.html; }
+location ~* ^/mct2025(?:/index\.php)?/programacao-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/programacao-snct.html; }
+location ~* ^/mct2025(?:/index\.php)?/resumos-expandidos/?$ { return 301 https://mct.pep3.ifsp.edu.br/#anais; }
+location ~* ^/mct2025(?:/index\.php)?/organizacao/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#organizacao; }
+location ~* ^/mct2025(?:/index\.php)?/certificados/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#certificados; }
+location ~* ^/mct2025(?:/index\.php)?/competicoes/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#competicoes; }
+location ~* ^/mct2025(?:/index\.php)?/submissao-de-atividades-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/#submissao-snct; }
 
 # --- Páginas da edição 2026 (/mct/) ---
-location ~ ^/mct/index\.php/submissao-de-trabalhos/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/submissao.html; }
-location ~ ^/mct/index\.php/programacao-mc2t/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/programacao-mc2t.html; }
-location ~ ^/mct/index\.php/programacao-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/programacao-snct.html; }
-location ~ ^/mct/index\.php/resumos-expandidos/?$ { return 301 https://mct.pep3.ifsp.edu.br/#anais; }
-location ~ ^/mct/index\.php/organizacao/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/#organizacao; }
-location ~ ^/mct/index\.php/certificados/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/#certificados; }
-location ~ ^/mct/index\.php/submissao-de-atividades-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/#submissao-snct; }
-location ~ ^/mct/index\.php/contato/?$ { return 301 https://mct.pep3.ifsp.edu.br/#contato; }
-location ^~ /mct { return 301 https://mct.pep3.ifsp.edu.br/; }
+location ~* ^/mct(?:/index\.php)?/submissao-de-trabalhos/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/submissao.html; }
+location ~* ^/mct(?:/index\.php)?/programacao-mc2t/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/programacao-mc2t.html; }
+location ~* ^/mct(?:/index\.php)?/programacao-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/programacao-snct.html; }
+location ~* ^/mct(?:/index\.php)?/resumos-expandidos/?$ { return 301 https://mct.pep3.ifsp.edu.br/#anais; }
+location ~* ^/mct(?:/index\.php)?/organizacao/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/#organizacao; }
+location ~* ^/mct(?:/index\.php)?/certificados/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/#certificados; }
+location ~* ^/mct(?:/index\.php)?/submissao-de-atividades-snct/?$ { return 301 https://mct.pep3.ifsp.edu.br/2026/#submissao-snct; }
+location ~* ^/mct(?:/index\.php)?/contato/?$ { return 301 https://mct.pep3.ifsp.edu.br/#contato; }
+
+# --- Catch-alls (sempre por último, sem ^~) ---
+location ~* ^/mct2025(?:/.*)?$ { return 301 https://mct.pep3.ifsp.edu.br/2025/; }
+location ~* ^/mct(?:/.*)?$ { return 301 https://mct.pep3.ifsp.edu.br/; }
 ```
 
 **Opcional – subdomínio `eventos.pep2.ifsp.edu.br`:**

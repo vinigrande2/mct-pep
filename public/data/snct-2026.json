@@ -1,0 +1,1966 @@
+{
+  "evento": "23ª Semana Nacional de Ciência e Tecnologia (SNCT 2026)",
+  "periodo": "26 a 30 de outubro de 2026",
+  "tema": "Ciência Delas",
+  "atividades": [
+    {
+      "id": 338,
+      "titulo": "Angular com TypeScript (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Técnico Integrado Informática. \n\nAprenda os fundamentos de Angular com TypeScript em um minicurso prático e rápido. Uma introdução direta ao ponto para você entender a estrutura do framework e começar a criar suas primeiras aplicações web.",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A210 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Silvio Vieira Ramos",
+        "Guilherme Noboru Onishi Hirohara",
+        "Pedro da Silva Silveira"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 256,
+      "titulo": "Design de interfaces com figma (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nNeste minicurso pratico e direto ao ponto, voce vai aprender a utilizar os principais recursos da ferramnta para criar layouts profissionais, organizar seus projeto e dar vida a prototipos interativos, tudo direto no navegador.",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Ismael Sodré Bezerra da Silva",
+        "Pedro Centurion",
+        "Genilson da Silva Junior"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 259,
+      "titulo": "Docker e conteineres na prática (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nNeste minicurso, você vai aprender desde os conceitos básicos de Docker e containers até sua utilização na prática.\nIrá entender como criar, executar e gerenciar containers de forma simples e eficiente.\nAo final, você estará preparado para utilizar Docker em seus próprios projetos.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Kauan Silva Camargo",
+        "Pedro Henrique Rodrigues de Moraes",
+        "Fernando Lima Liberto Pedreira"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 249,
+      "titulo": "Latex Básico",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nCurso para aprendizagem de escrita de relatórios em latex",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "D104 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Luiza Oliveira Dos Santos"
+      ],
+      "responsaveis": [
+        "Bruno Cesar Vani"
+      ]
+    },
+    {
+      "id": 274,
+      "titulo": "Preparação ENADE",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos que farão o Enade. \n\nPreparação para os aluno que irão fazer a prova do ENADE \nSistemas Operacionais\nRedes de Computadores\nSistemas Distribuídos\nSegurança da Informação",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A201 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Kleber Manrique Trevisani"
+      ],
+      "responsaveis": [
+        "Kleber Manrique Trevisani"
+      ]
+    },
+    {
+      "id": 240,
+      "titulo": "Primeiros Passos com React (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nAprenda os fundamentos do React de forma prática e acessível. Neste curso, você dará os primeiros passos na criação de interfaces modernas, conhecendo componentes, JSX, props, estado e outros conceitos essenciais para começar a desenvolver aplicações com React.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Tobias Rafael da Silva Rosa",
+        "Adrian da Silva Alvarenga",
+        "Gabriel Pontel de Mori"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 281,
+      "titulo": "English Up! Destravando o Inglês: Vocabulário Básico",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Técnico Integrado Informática, Técnico Integrado Edificações, Técnico Integrado Mecatrônica.\n\nMinicurso introdutório que apresenta aos estudantes uma base essencial de vocabulário em inglês, com palavras e expressões fundamentais para o dia a dia. O objetivo é construir um repertório inicial que facilite o aprendizado e a compreensão da gramática inglesa posteriormente.",
+      "vagas": 30,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "B108 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Manuela Barbosa da Silva Santos"
+      ],
+      "responsaveis": [
+        "Ana Carolina Bueno Borges"
+      ]
+    },
+    {
+      "id": 315,
+      "titulo": "Exposição Artística Elas & Ciência",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Todos. \n\nOs alunos interessados se inscrevem na atividade tendo um prazo para realizar uma obra de arte de acordo com o tema da SNCT e, dentro da escola fica organizado um lugar para fazer uma exposição de todas as obras dos inscritos.",
+      "vagas": 20,
+      "cargaHorariaMin": 420,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "09:00",
+          "fim": "16:00",
+          "sala": "A202 – Sala de Aula"
+        },
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "09:00",
+          "fim": "16:00",
+          "sala": "A202 – Sala de Aula"
+        },
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "09:00",
+          "fim": "16:00",
+          "sala": "A202 – Sala de Aula"
+        },
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "09:00",
+          "fim": "16:00",
+          "sala": "A202 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Joycy Vitoria Dos Santos Ferreira"
+      ],
+      "responsaveis": [
+        "Joycy Vitoria Dos Santos Ferreira"
+      ]
+    },
+    {
+      "id": 348,
+      "titulo": "Mesa-redonda: Ciências delas: trajetórias femininas na construção civil",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Público alvo: Alunos do curso Técnico Integrado em Edificações, Técnico Concomitante em Edificações e Design de Interiores\nA mesa-redonda propõe um diálogo sobre as trajetórias acadêmicas e profissionais de mulheres na área da construção civil, abordando suas experiências durante a formação, os desafios encontrados e as oportunidades de inserção no mercado de trabalho. Por meio do compartilhamento de vivências e perspectivas, a atividade busca valorizar a participação feminina no setor, aproximar as estudantes de diferentes possibilidades de atuação profissional e incentivar reflexões sobre o papel das mulheres na ciência, na tecnologia e na construção civil.",
+      "vagas": 100,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "09:00",
+          "fim": "12:00",
+          "sala": "A213 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Karen Cristina Verduro de Souza",
+        "Nathalya Dos Santos de Oliveira"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 344,
+      "titulo": "Movimento IF – Esporte, Saúde e Integração!",
+      "modalidade": "Oficina",
+      "descricao": "Publico: Apenas para os Técnicos Integrado. \nA oficina Movimento IF incentiva a prática de esportes no ginásio, promovendo saúde, bem-estar, diversão, trabalho em equipe e socialização, valorizando o respeito, a cooperação e o espírito esportivo.",
+      "vagas": 100,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "C104 – Ginásio Poliesportivo"
+        }
+      ],
+      "ministrantes": [
+        "Adrian da Silva Alvarenga",
+        "Alexandre Ferreira Pereira de Oliveira",
+        "Mariana Fonseca"
+      ],
+      "responsaveis": [
+        "Bruno Cesar Vani"
+      ]
+    },
+    {
+      "id": 339,
+      "titulo": "MySQL na Prática: Introdução a Bancos de Dados (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Técnico Integrado Informática. \n\nAprenda os conceitos básicos de bancos de dados e pratique comandos SQL no MySQL, desde a criação de tabelas até consultas e manipulação de dados.",
+      "vagas": 25,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "D104 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Samira de Oliveira de Andrade",
+        "Yasmin Luny Hondo Pacheco",
+        "Letícia Reis da Silva"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 254,
+      "titulo": "Preparação para ENADE",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos que farão o Enade. \n\nPreparação dos alunos que irão fazer a prova do ENADE - Disciplina BANCO DE DADOS",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A210 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Vilson Francisco Maziero"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 244,
+      "titulo": "Primeiros Passos do Processamento de Linguagem Natural (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nAprenda os principais conceitos de Processamento de Linguagem Natural (PLN) e descubra como a inteligência artificial pode compreender, analisar e gerar textos. Explore técnicas e aplicações práticas para transformar dados de linguagem em soluções inteligentes.",
+      "vagas": 30,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Tobias Rafael da Silva Rosa",
+        "Robert Tavera Rodrigues",
+        "Gabriel Pontel de Mori"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 322,
+      "titulo": "Trajetórias de Mulheres na Engenharia, Ciência e Tecnologia",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Público-Alvo: Somente alunos de Bacharelado em Engenharia Elétrica, Técnico Integrado Mecatrônica e Técnico em Energias Renováveis. \n\nMesa-redonda com ex-alunas do curso de Engenharia Elétrica do IFSP – Campus Presidente Epitácio, destinada ao compartilhamento de trajetórias acadêmicas e profissionais e à discussão sobre a inserção das mulheres na Engenharia, Ciência e Tecnologia. A atividade abordará experiências no mercado de trabalho e/ou no meio científico, desafios, oportunidades e perspectivas sobre a participação feminina nessas áreas.",
+      "vagas": 80,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "14:00",
+          "fim": "15:00",
+          "sala": "A213 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Nayara Fernanda Santos Delfino",
+        "Ana Carolina de Souza",
+        "Glória Sahara Maneti Goulart Coimbra",
+        "Alana Byatriz Lopes San Martin"
+      ],
+      "responsaveis": [
+        "Ana Carolina Bueno Borges"
+      ]
+    },
+    {
+      "id": 328,
+      "titulo": "Literatura Delas: mulheres, conhecimento e transformação social - Marina",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente Letras. \n\nOficina literária a partir de obras de Carolina Maria de Jesus, Conceição Evaristo e Marina Colasanti para incentivar as práticas de leitura literária, evidenciar a literatura produzida por mulheres como espaço de construção de conhecimento e expressão de experiências sociais, contribuindo para a valorização da participação feminina na cultura, na ciência e na sociedade.",
+      "vagas": 35,
+      "cargaHorariaMin": 50,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "14:20",
+          "fim": "15:10",
+          "sala": "EX04 – Escola Estadual Marina Amarante Ribeiro V. Sanches"
+        }
+      ],
+      "ministrantes": [
+        "Luciana Raquel Alves Lopes Duarte",
+        "Maria Vitória Lourenço Tsuji",
+        "Elisangela Santos Dos Anjos"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 319,
+      "titulo": "Mural das vivências pibidianas",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente alunos do Programa Institucional de Bolsas de Iniciação à Docência. \n\nExposição de relatos e manifestações escritas e multissemióticas acerca das experiências dos licenciandos no processo formativo vivenciado durante o PIBID – edital Capes 10/2024. Cada bolsista do Pibid auxiliará na composição do mural com pelos menos uma produção/relato. O painel será montado na primeira noite do evento e ficará em exposição durante a semana toda.",
+      "vagas": 60,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "18:00",
+          "fim": "19:00",
+          "sala": "EXT2 – Atividade Externa"
+        },
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "18:00",
+          "fim": "19:00",
+          "sala": "EXT2 – Atividade Externa"
+        },
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "18:00",
+          "fim": "19:00",
+          "sala": "EXT2 – Atividade Externa"
+        },
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "18:00",
+          "fim": "19:00",
+          "sala": "EXT2 – Atividade Externa"
+        },
+        {
+          "data": "2026-10-30",
+          "dataBr": "30/10/2026",
+          "inicio": "18:00",
+          "fim": "19:00",
+          "sala": "EXT2 – Atividade Externa"
+        }
+      ],
+      "ministrantes": [
+        "Aletéia Eleuterio Alves Chevbotar",
+        "Gislene Aparecida da Silva Barbosa"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 255,
+      "titulo": "Gestão de TI na Prática: Carreira e Mercado (AE)",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Todos. \n\nA palestra abordará a trajetória profissional da palestrante na área de Tecnologia da Informação, destacando experiências, desafios e aprendizados ao longo da carreira, além dos principais aspectos da gestão de TI e das oportunidades no mercado",
+      "vagas": 80,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B107 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Thayssa Rodrigues"
+      ],
+      "responsaveis": [
+        "Kleber Manrique Trevisani"
+      ]
+    },
+    {
+      "id": 302,
+      "titulo": "Logística Reversa: ciência, sustentabilidade e protagonismo feminino (SEM MINISTRANTE)",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Todos. \n\nA palestra abordará a logística reversa como uma importante ferramenta de sustentabilidade, mostrando como a coleta, a separação, o reaproveitamento e a destinação adequada dos resíduos contribuem para a preservação do meio ambiente e para a economia circular.\n\nNesse contexto, será apresentada a atuação de uma cooperativa formada por aproximadamente 80% de mulheres, destacando o papel feminino na organização, no trabalho coletivo, na inovação e na construção de soluções sustentáveis para a sociedade.\n\nA atividade dialoga diretamente com o tema da 23ª Semana Nacional de Ciência e Tecnologia – “Ciência Delas”, que em 2026 valoriza o protagonismo das mulheres na produção, aplicação e disseminação do conhecimento científico e tecnológico.\n\nMais do que falar sobre resíduos, a palestra pretende mostrar que ciência, tecnologia, sustentabilidade e conhecimento também estão presentes no trabalho cotidiano dessas mulheres, que transformam materiais descartados em oportunidades, renda, inclusão social e benefícios ambientais.",
+      "vagas": 70,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [],
+      "responsaveis": [
+        "Verônica Freitas"
+      ]
+    },
+    {
+      "id": 318,
+      "titulo": "Palestra de abertura da SNCT e mesa-redonda Ciências Delas.",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Público alvo: Todos. \n\nEvento de Abertura da Semana Nacional de Ciência e Tecnologia (SNCT/2026) e 14ª Mostra Científica, Cultural e Tecnológica (MC²T) do IFSP/PEP. Em 2026, SNCT convoca a sociedade para um diálogo sobre o tema “Ciência Delas”. Na mesa-redonda as palestrantes discutirão sobre a valorização do protagonismo feminino na produção e difusão do conhecimento cientifico, tecnologico e cultural.",
+      "vagas": 200,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "EXT1 – Anfiteatro João Brilhante"
+        }
+      ],
+      "ministrantes": [
+        "Maria Cristina Rizk",
+        "Taís Andrade Dos Santos"
+      ],
+      "responsaveis": [
+        "Juliana Aparecida Matias Zechi"
+      ]
+    },
+    {
+      "id": 287,
+      "titulo": "Prática em Montagem de Sistema Fotovoltaico",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos do Terceiro Ano de Técnico em Sistemas de Energias Renováveis. \n\nOs participantes irão montar e desmontar sistema fotovoltaico presente no telhado didático externo do campus.",
+      "vagas": 20,
+      "cargaHorariaMin": 210,
+      "horarios": [
+        {
+          "data": "2026-10-26",
+          "dataBr": "26/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "A107 – Laboratório de Eficiência Energética"
+        }
+      ],
+      "ministrantes": [
+        "Davi Leonardo Bezerra"
+      ],
+      "responsaveis": [
+        "Fernando Barros Rodrigues"
+      ]
+    },
+    {
+      "id": 298,
+      "titulo": "Meninas Epitacianas nas Exatas: Laboratório Investigativo - Turma 1",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Informática, Técnico Integrado Edificações, Técnicos Integrado Mecatrônica. \n\nEsta atividade tem como finalidade levantar os conhecimentos prévios dos alunos do 1° ano sobre o laboratório de química. Após uma atividade divertida de Perguntas e Respostas sobre o laboratório - equipamentos, vidrarias e preparo de soluções. Os alunos conhecerão o laboratório de forma mais aprofundada! Calma, não vamos explodir nada...",
+      "vagas": 20,
+      "cargaHorariaMin": 80,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "07:10",
+          "fim": "08:30",
+          "sala": "B101 – Laboratório de Ciências da Natureza"
+        }
+      ],
+      "ministrantes": [
+        "Leticia Souza Lemos"
+      ],
+      "responsaveis": [
+        "Leticia Souza Lemos"
+      ]
+    },
+    {
+      "id": 329,
+      "titulo": "Literatura Delas: mulheres, conhecimento e transformação social - Leitão",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente Letras. \n\nOficina literária a partir de obras de Carolina Maria de Jesus, Conceição Evaristo e Marina Colasanti para incentivar as práticas de leitura literária, evidenciar a literatura produzida por mulheres como espaço de construção de conhecimento e expressão de experiências sociais, contribuindo para a valorização da participação feminina na cultura, na ciência e na sociedade.",
+      "vagas": 35,
+      "cargaHorariaMin": 50,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "07:50",
+          "fim": "08:40",
+          "sala": "EX03 – Escola Estadual Professor Antonio de C. Leitao"
+        }
+      ],
+      "ministrantes": [
+        "Fernanda Porcel",
+        "Marayah Souza de Carvalho",
+        "Heloiza de Souza Moreno"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 242,
+      "titulo": "Angular com TypeScript (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nAprenda os fundamentos de Angular com TypeScript em um minicurso prático e rápido. Uma introdução direta ao ponto para você entender a estrutura do framework e começar a criar suas primeiras aplicações web.",
+      "vagas": 30,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Pedro da Silva Silveira",
+        "Guilherme Noboru Onishi Hirohara",
+        "Silvio Vieira Ramos"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 285,
+      "titulo": "Automação de Fluxo com N8N (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nApresentação de possíveis soluções com automações utilizando a ferramenta n8n",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "João Guilherme Pineda Nogueira",
+        "Lucas Nogueira Cunha Bastos"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 243,
+      "titulo": "Engenharia de Prompt para Desenvolvedores (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Todos. \n\nCurso voltado ao desenvolvimento de habilidades práticas em Engenharia de Prompt aplicada à programação, capacitando desenvolvedores a utilizar ferramentas de Inteligência Artificial de forma mais eficiente no desenvolvimento de software. Serão abordadas técnicas para criação de prompts, geração e revisão de código, debugging, documentação, testes, refatoração e uso de IA como apoio ao processo de desenvolvimento",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Alexandre Ferreira Pereira de Oliveira",
+        "Luiz Felipe Aragão de Oliveira",
+        "Mateus Rodrigues Rocha Ribeiro"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 341,
+      "titulo": "Introdução ao Python",
+      "modalidade": "Minicurso",
+      "descricao": "Publico alvo: Tecnico de informatica",
+      "vagas": 25,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A203 – Laboratório de Sistemas Microcontroladores"
+        }
+      ],
+      "ministrantes": [
+        "Pedro Henrique Rodrigues de Moraes",
+        "Kauan Silva Camargo",
+        "Fernando Lima Liberto Pedreira"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 286,
+      "titulo": "Construção e Lançamento de Foguetes de Garrafas PET's",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente para alunos de Técnico Integrado Informática,Técnico Integrado Edificações, Técnico Integrado Mecatrônico e Técnico de Edificações. \n\nA atividade será realizada em duplas, em dois momentos distintos: confecção dos foguetes e, posteriormente, lançamento dos mesmos. Este último, ocorrerá como forma de um campeonato, no qual será considerada vencedora a dupla que conseguir alcançar o alvo (ou o mais próximo do mesmo).",
+      "vagas": 40,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "09:00",
+          "fim": "12:00",
+          "sala": "B104 – Laboratório de Física"
+        },
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "07:10",
+          "fim": "10:10",
+          "sala": "P101 – ATIVIDADE NO PATIO"
+        }
+      ],
+      "ministrantes": [
+        "Cléber Aparecido Rocha Dantas",
+        "Maiara da Silva Santos Lima"
+      ],
+      "responsaveis": [
+        "Maiara da Silva Santos Lima"
+      ]
+    },
+    {
+      "id": 314,
+      "titulo": "Do desenho à modelagem e representação em 3D",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Edificações, Técnico Edificações e Técnico em Designer de Interiores. \n\nO minicurso apresenta os fundamentos da modelagem e representação tridimensional, conduzindo os alunos desde a construção inicial do espaço até a elaboração de uma apresentação visual do projeto. Desta maneira, os alunos irão criar e organizar um modelo tridimensional simples no SketchUp, utilizando ferramentas básicas de desenho e modelagem, inserir elementos e materiais, organizar o ambiente e produzir vistas para apresentação do projeto.",
+      "vagas": 30,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "09:00",
+          "fim": "12:00",
+          "sala": "A210 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "João Victor Moitinho Roncon"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 331,
+      "titulo": "Meninas Epitacianas nas Exatas: Laboratório Investigativo - Turma 2",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Informática, Técnico Integrado Edificações, Técnicos Integrado Mecatrônica. \n\nEsta atividade tem como finalidade levantar os conhecimentos prévios dos alunos do 1° ano sobre o laboratório de química. Após uma atividade divertida de Perguntas e Respostas sobre o laboratório - equipamentos, vidrarias e preparo de soluções. Os alunos conhecerão o laboratório de forma mais aprofundada! Calma, não vamos explodir nada...",
+      "vagas": 20,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "09:00",
+          "fim": "10:30",
+          "sala": "B101 – Laboratório de Ciências da Natureza"
+        }
+      ],
+      "ministrantes": [
+        "Leticia Souza Lemos"
+      ],
+      "responsaveis": [
+        "Leticia Souza Lemos"
+      ]
+    },
+    {
+      "id": 283,
+      "titulo": "Relato de experiência: projeto de ensino em filosofia e educação para relações étnico-raciais",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Todos. \n\nRoda de conversa com a estudante bolsista do projeto de ensino em filosofia, destacando as ações e os temas trabalhados em 2026.",
+      "vagas": 40,
+      "cargaHorariaMin": 50,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "09:00",
+          "fim": "09:50",
+          "sala": "B109 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Nicole Emanuely Oliveira Nunes"
+      ],
+      "responsaveis": [
+        "Maicon Jose Fortunato"
+      ]
+    },
+    {
+      "id": 280,
+      "titulo": "Literatura Delas: mulheres, conhecimento e transformação social - Murgel",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente Letras. \n\nOficina literária a partir de obras de Carolina Maria de Jesus, Conceição Evaristo e Marina Colasanti para incentivar as práticas de leitura literária, evidenciar a literatura produzida por mulheres como espaço de construção de conhecimento e expressão de experiências sociais, contribuindo para a valorização da participação feminina na cultura, na ciência e na sociedade.",
+      "vagas": 35,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "10:40",
+          "fim": "11:30",
+          "sala": "EX01 – Escola Estadual Engenheiro Orlando Drumond Murgel"
+        }
+      ],
+      "ministrantes": [
+        "Franciele Cristina de Vitor Mello Neves",
+        "Fernando Marcelo Olmo",
+        "Giovanna Lima"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 332,
+      "titulo": "Meninas Epitacianas nas Exatas: Laboratório Investigativo - Turma 3",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Informática, Técnico Integrado Edificações, Técnicos Integrado Mecatrônica. \n\nEsta atividade tem como finalidade levantar os conhecimentos prévios dos alunos do 1° ano sobre o laboratório de química. Após uma atividade divertida de Perguntas e Respostas sobre o laboratório - equipamentos, vidrarias e preparo de soluções. Os alunos conhecerão o laboratório de forma mais aprofundada! Calma, não vamos explodir nada...",
+      "vagas": 20,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "11:00",
+          "fim": "12:30",
+          "sala": "B101 – Laboratório de Ciências da Natureza"
+        }
+      ],
+      "ministrantes": [
+        "Leticia Souza Lemos"
+      ],
+      "responsaveis": [
+        "Leticia Souza Lemos"
+      ]
+    },
+    {
+      "id": 248,
+      "titulo": "Aplicações utilizando LangChain (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nIntegração LangChain em uma aplicação utilizando Fast API",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Murilo Lopes Fray de Oliveira",
+        "Brenno Murakami"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 279,
+      "titulo": "Destruindo o mito da AGI (Inteligência Artificial Em Geral) (AE)",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nUm talk direto sobre o que realmente é a AGI é por que existe tanto hype em torno desse conceito. Vamos separar o que é realidade, expectativa e ficção quando falamos sobre o futuro e presente da inteligência artificial.",
+      "vagas": 45,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Diego Silva de Salles"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 311,
+      "titulo": "Do 2D ao BIM: primeiros passos no Revit",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Edificações, Técnico Edificações e Técnico de designer de interiores. \n\nO minicurso apresenta aos alunos dos cursos Técnicos em Edificações e em Design de Interiores os fundamentos do Revit e da metodologia BIM, por meio de uma atividade prática de modelagem de um pequeno projeto arquitetônico. Durante a atividade, os participantes conhecerão a interface e os principais recursos do software, desenvolvendo um modelo com paredes, portas, janelas, ambientes e mobiliário.  Ao final, os alunos aprenderão a gerar diferentes representações a partir do modelo, como planta baixa, cortes, elevações e vistas 3D, compreendendo como uma alteração realizada no modelo pode se refletir nas demais representações do projeto. O minicurso terá caráter introdutório e essencialmente prático, proporcionando aos participantes uma primeira experiência com o fluxo de trabalho BIM e suas aplicações nas áreas de Edificações e Design de Interiores.",
+      "vagas": 30,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "14:00",
+          "fim": "17:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Davi Leonardo Bezerra"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 345,
+      "titulo": "Movimento IF – Esporte, Saúde e Integração!",
+      "modalidade": "Oficina",
+      "descricao": "Publico: Apenas para os Técnicos Integrado. \nA oficina Movimento IF incentiva a prática de esportes no ginásio, promovendo saúde, bem-estar, diversão, trabalho em equipe e socialização, valorizando o respeito, a cooperação e o espírito esportivo.",
+      "vagas": 100,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "C104 – Ginásio Poliesportivo"
+        }
+      ],
+      "ministrantes": [
+        "Mariana Fonseca",
+        "Alexandre Ferreira Pereira de Oliveira"
+      ],
+      "responsaveis": [
+        "Bruno Cesar Vani"
+      ]
+    },
+    {
+      "id": 253,
+      "titulo": "MySQL na Prática: Introdução a Bancos de Dados (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nAprenda os conceitos básicos de bancos de dados e pratique comandos SQL no MySQL, desde a criação de tabelas até consultas e manipulação de dados.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A203 – Laboratório de Sistemas Microcontroladores"
+        }
+      ],
+      "ministrantes": [
+        "Yasmin Luny Hondo Pacheco",
+        "Samira de Oliveira de Andrade",
+        "Letícia Reis da Silva"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 241,
+      "titulo": "Node JS na Prática (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nAprenda os fundamentos do Node.js do zero em um minicurso prático e rápido. Uma introdução direta ao ponto para você entender como funciona o desenvolvimento backend.",
+      "vagas": 30,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Pedro da Silva Silveira",
+        "Silvio Vieira Ramos",
+        "Guilherme Noboru Onishi Hirohara"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 260,
+      "titulo": "Python para Data Science (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nEste curso apresentará os principais conceitos de Python aplicados à Ciência de Dados, abordando desde os fundamentos da linguagem até a manipulação, análise e visualização de dados. Ao longo do curso, serão apresentados exemplos práticos para facilitar o aprendizado e mostrar como Python pode ser utilizado na resolução de problemas com dados.",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A210 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Pedro Henrique Lima Plinio da Silva",
+        "Thayssa Rodrigues",
+        "Guilherme Moraes da Silva"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 250,
+      "titulo": "Do Monólito ao Microserviço: Como Multiplicamos Nossos Problemas (AE)",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nUma visão sobre a evolução do mercado de tecnologia e das arquiteturas de software, do passado ao cenário atual. Vamos explorar a transição do monolito aos microserviços, as tecnologias que impulsionam essas mudanças e seus impactos.\nDiscutiremos as tendências e os desafios que podem moldar o futuro do desenvolvimento de software.",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "18:00",
+          "fim": "20:00",
+          "sala": "B107 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Thyago de Luca Silva Costa"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 351,
+      "titulo": "Do 2D ao BIM: primeiros passos no Revit",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Edificações, Técnico Edificações e Técnico de designer de interiores. \n\nO minicurso apresenta aos alunos dos cursos Técnicos em Edificações e em Design de Interiores os fundamentos do Revit e da metodologia BIM, por meio de uma atividade prática de modelagem de um pequeno projeto arquitetônico. Durante a atividade, os participantes conhecerão a interface e os principais recursos do software, desenvolvendo um modelo com paredes, portas, janelas, ambientes e mobiliário.  Ao final, os alunos aprenderão a gerar diferentes representações a partir do modelo, como planta baixa, cortes, elevações e vistas 3D, compreendendo como uma alteração realizada no modelo pode se refletir nas demais representações do projeto. O minicurso terá caráter introdutório e essencialmente prático, proporcionando aos participantes uma primeira experiência com o fluxo de trabalho BIM e suas aplicações nas áreas de Edificações e Design de Interiores.",
+      "vagas": 30,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Davi Leonardo Bezerra"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 284,
+      "titulo": "Samba de Bumbo: quais memórias cantam as palavras? (SEM MINISTRANTE)",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente alunos de Letras. \n\nA Oficina contará  a origem e difusão do Samba de Bumbo, para depois produzir quadrinhas que serão cantadas em coro. Haverá o uso de um instrumento musical, provavelmente um bumbo.",
+      "vagas": 60,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "C104 – Ginásio Poliesportivo"
+        }
+      ],
+      "ministrantes": [
+        "Lucia Gabrieli Steves Oliveira"
+      ],
+      "responsaveis": [
+        "Anita Luisa Fregonesi de Moraes"
+      ]
+    },
+    {
+      "id": 308,
+      "titulo": "Tecendo Saberes: Competência em Informação e Estratégias de Busca em Bases Científicas",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Todos. \n\nUm minicurso prático para estudantes que querem descomplicar a pesquisa acadêmica: aprenda a encontrar artigos de qualidade, utilizar operadores de busca e dominar as principais bases de dados científicas.\nO minicurso capacita os estudantes no desenvolvimento da competência em informação para a produção científica. Aborda desde o planejamento da pesquisa bibliográfica e definição de termos até a aplicação de técnicas avançadas de busca e navegação nas principais bases de dados acadêmicas.",
+      "vagas": 45,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Isis Ferreira"
+      ],
+      "responsaveis": [
+        "Isis Ferreira"
+      ]
+    },
+    {
+      "id": 292,
+      "titulo": "Violência extrema nas escolas brasileiras: gênero, machismo e os desafios para a educação -",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Somente alunos de Pedagogia. \n\nPara além dos dados, buscaremos refletir sobre o papel da educação na desconstrução de estereótipos e práticas discriminatórias e na construção de uma cultura escolar pautada pela igualdade, pelo respeito e pela valorização da diversidade.",
+      "vagas": 100,
+      "cargaHorariaMin": 210,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "19:00",
+          "fim": "22:30",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Cléo Garcia"
+      ],
+      "responsaveis": [
+        "Juliana Aparecida Matias Zechi"
+      ]
+    },
+    {
+      "id": 321,
+      "titulo": "Do Primeiro Estágio à Liderança: O Que Aprendi pelo Caminho",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Técnico Integrado Mecatrônica, Técnico Edificações e Engenharia Elétrica e Técnico em Sistemas de Energias Renováveis.\n\nCom sólida trajetória construída no chão de fábrica e na gestão técnica, Francielle Ferrari compartilhará sua jornada de evolução profissional, desde a graduação e o primeiro estágio até a liderança como Supervisora de Engenharia de Manufatura.",
+      "vagas": 60,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2026-10-27",
+          "dataBr": "27/10/2026",
+          "inicio": "19:30",
+          "fim": "20:30",
+          "sala": "B108 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Francielle Conrado"
+      ],
+      "responsaveis": [
+        "Renan Tenorio Santos"
+      ]
+    },
+    {
+      "id": 251,
+      "titulo": "Desenvolvimento de API Rest com Spring Boot (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nAprenda a construir APIs RESTful robustas e escaláveis utilizando o Spring Boot, um dos frameworks mais utilizados no mercado para desenvolvimento backend em Java. Neste curso, você vai entender os principais conceitos da arquitetura REST, criar endpoints para operações CRUD, trabalhar com persistência de dados usando Spring Data JPA e validar requisições.",
+      "vagas": 30,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Thaynara Alves",
+        "Kevin Yuri Macera",
+        "Felipe de Souza Costa"
+      ],
+      "responsaveis": [
+        "César Alberto da Silva"
+      ]
+    },
+    {
+      "id": 238,
+      "titulo": "Introdução ao Git e GitHub: Controle de Versão para Iniciantes (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos que estão cursando Ferramentas de Programação I. \n\nEste minicurso tem como objetivo capacitar os estudantes no uso inicial do Git e do GitHub, ferramentas de gerenciamento profissional de código-fonte no cenário tecnológico atual. O curso abrange os conteúdos de conceitos fundamentais de controle de versão, instalação e configuração do ambiente, e a execução dos comandos essenciais através do terminal, tais como inicialização, preparação e registro de alterações. Adicionalmente, será abordada a integração com o GitHub para a criação de repositórios remotos, a sincronização de projetos e as boas práticas de organização de portfólios acadêmicos e profissionais.",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A210 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Karina Lemes Bombonato",
+        "Maristela Ayumi Ricardo Sakakibara",
+        "Leo Martelli"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 282,
+      "titulo": "Metodologias ageis e Scrum (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nO minicurso apresenta algumas das principais metodologias ágeis, com destaque para o Scrum. Serão abordados seus conceitos, princípios e práticas, buscando apresentar ferramentas que auxiliem na organização, planejamento e desenvolvimento de projetos de forma colaborativa e eficiente.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Lafit de Almeida Alves Filho",
+        "Sofia Martins Ribeiro",
+        "Julia de Souza Costa"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 335,
+      "titulo": "Minicurso de CNC em centro de usinagem",
+      "modalidade": "Oficina",
+      "descricao": "Público: Técnico Integrado em Informática. Este minicurso de Controle Numérico Computadorizado (CNC) é uma oportunidade de aprendizado introdutório e prático para quem deseja explorar a fabricação automatizada e adquirir habilidades práticas para operar e programar máquinas CNC.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Charles de Souza Silva"
+      ],
+      "responsaveis": [
+        "Charles de Souza Silva"
+      ]
+    },
+    {
+      "id": 347,
+      "titulo": "Competição acadêmica: Concurso Ponte de Palito",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Alunos do curso Técnico Integrado em Edificações, Técnico Concomitante em Edificações e Design de Interiores\nO concurso compreende a avaliação de um protótipo de uma ponte, executado com palitos de picolé de madeira e ligados com cola. O protótipo que deverá resistir a uma determinada carga crescente, para avaliação do seu desempenho estrutural. O objetivo do concurso é incentivar estudantes do Curso Técnico em Edificações para a análise do comportamento dos materiais sob a ação de carregamentos, além de estimular a criatividade e a busca de novas informações para o cálculo de estruturas do tipo Treliça.",
+      "vagas": 100,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "09:00",
+          "fim": "12:00",
+          "sala": "P102 – ATIVIDADE NO PATIO"
+        }
+      ],
+      "ministrantes": [
+        "Bruno do Vale Silva"
+      ],
+      "responsaveis": [
+        "Bruno do Vale Silva"
+      ]
+    },
+    {
+      "id": 343,
+      "titulo": "Solte o som",
+      "modalidade": "Oficina",
+      "descricao": "Atividade cultural aberta a todos os alunos interessados em compartilhar seus talentos musicais. As apresentações poderão ser realizadas em formato de karaokê ou com instrumentos musicais, individuais ou em grupo, promovendo a integração, a expressão artística e a diversão",
+      "vagas": 300,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "10:45",
+          "fim": "12:45",
+          "sala": "P101 – ATIVIDADE NO PATIO"
+        }
+      ],
+      "ministrantes": [
+        "Juliana Aparecida Matias Zechi"
+      ],
+      "responsaveis": [
+        "Juliana Aparecida Matias Zechi"
+      ]
+    },
+    {
+      "id": 293,
+      "titulo": "Dança e o Poder do Movimento",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Todos. \n\nA oficina “Dança e o Poder do Movimento” proporciona ao público presente uma experiência de descoberta e expressão por meio da dança. A partir de exercícios de consciência corporal, respiração, equilíbrio e movimentos espontâneos, os participantes serão convidados a perceber e explorar as possibilidades do próprio corpo.\nAo longo da oficina, serão trabalhados ritmo, espaço e expressão, finalizando com uma sequência coreográfica, colocando em prática os movimentos explorados durante a atividade. A proposta é mostrar que dançar vai além de seguir passos: é também sentir, se expressar, criar e se conectar com o próprio corpo.",
+      "vagas": 20,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "B103 – Laboratório de Inovação"
+        }
+      ],
+      "ministrantes": [
+        "Jaqueline Barboza Santos Rodrigues"
+      ],
+      "responsaveis": [
+        "Mariana Soares Leme"
+      ]
+    },
+    {
+      "id": 257,
+      "titulo": "Libras Kids",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Todos. \n\nA atividade será realizada para as crianças aprenderem Libras básicas com alfabeto; música infantil e vocabulário do dia a dia .",
+      "vagas": 45,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "E102 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Marcos Leandro Palansi da Silva"
+      ],
+      "responsaveis": [
+        "Pricila Paixão Martins Rosa"
+      ]
+    },
+    {
+      "id": 273,
+      "titulo": "Preparação ENADE",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos que farão o Enade. \n\nPreparação dos alunos para prova do ENADE\nTeoria dos Grafos\nTeoria da Computação",
+      "vagas": 20,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "A213 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Cláudio m. Zaina"
+      ],
+      "responsaveis": [
+        "Cláudio m. Zaina"
+      ]
+    },
+    {
+      "id": 295,
+      "titulo": "Aspectos psicológicos na formação de professoras",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Somente alunos de Letras e Pedagogia. \n\nPalestra interativa para oferecer um espaço de diálogo de via dupla ensaiando uma percepção crítica da formação da identidade docente, dos processos de culpabilização profissional e do mito da vocação natural.",
+      "vagas": 40,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "B108 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Carlos Alberto Rodrigues"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 278,
+      "titulo": "Internet é terra sem lei? Do virtual ao escolar: liberdade e responsabilidade na proteção de crianças e adolescentes",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Somente alunos de Letras e Pedagogia. \n\nRoda de conversa para refletir sobre os limites entre liberdade de expressão e responsabilidade, direitos e deveres no ambiente digital, abordando situações que fazem parte da realidade de crianças e adolescentes, como exposição da imagem, cyberbullying, violência digital, disseminação de conteúdos, privacidade, conflitos nas redes sociais e os impactos dessas situações no ambiente escolar. A presente proposta estará fundamentada no ECA Digital e à proteção integral de crianças e adolescentes, buscando estabelecer uma conexão entre a legislação, a atuação da família, da escola, dos professores e dos demais integrantes da rede de proteção.",
+      "vagas": 110,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Willians Bispo Dos Santos Junior",
+        "Agda Almeida de Oliveira Andrade"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 294,
+      "titulo": "Mulheres que contam histórias: autoria feminina e protagonismo na literatura infantil",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente alunos de Letras e Pedagogia. \n\nA oficina propõe uma experiência de leitura e contação de histórias a partir de obras de literatura infantil escritas e protagonizadas por mulheres. Por meio de leituras, jogos e experimentações com voz, corpo e oralidade, os participantes serão convidados a refletir sobre autoria feminina, representação e formação de leitores. Em diálogo com o tema “Ciência Delas”, a atividade valoriza as mulheres como produtoras de conhecimento e cultura e destaca a literatura como espaço de construção de imaginários e ampliação de repertórios.",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B107 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Ana Paula Carneiro"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 310,
+      "titulo": "Projetar, especificar e construir com marcenaria sob medida -",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente alunos de Edificações\n\nA atividade abordará o universo da marcenaria sob medida, apresentando aos estudantes materiais, tecnologias, sistemas construtivos, ferragens, acabamentos e possibilidades de personalização, relacionando esses aspectos às decisões tomadas durante o desenvolvimento de projetos de interiores e de edificações. Serão discutidos também os principais cuidados na especificação e no detalhamento da marcenaria, evidenciando como decisões relacionadas a medidas, ergonomia, materiais, ferragens, circulação, instalações e características da obra podem interferir na fabricação, instalação, funcionalidade e durabilidade do mobiliário.\nApós a palestra, os estudantes serão convidados a desenvolver, em grupos, uma proposta preliminar de mobiliário planejado para um ambiente previamente definido. A atividade terá como ponto de partida um briefing de usuário, a partir do qual os grupos deverão desenvolver uma solução considerando: Conceito: definição da ideia norteadora do projeto; Funcionalidade: identificação das necessidades e atividades do usuário; Layout: organização dos elementos no espaço; Circulação: definição dos fluxos e áreas de passagem; Ergonomia: adequação das dimensões e relações entre usuário e mobiliário e Mobiliário planejado — definição de módulos, funções, dimensões e sistemas; Ao final, cada grupo apresentará sua proposta e receberá uma análise técnica da equipe da marcenaria, destacando aspectos positivos, possibilidades de…",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "19:00",
+          "fim": "23:00",
+          "sala": "B105 – Laboratório de Edificações"
+        }
+      ],
+      "ministrantes": [
+        "Fabrícia Mitiko Ikuta"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 336,
+      "titulo": "Ergonomia Estratégica: Como a Qualidade de Vida no Trabalho Alavanca os Resultados da Empresa",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Somente alunos de Processos Gerenciais.\n\nBreve Descrição: Esta apresentação aborda a ergonomia não apenas como uma exigência legal (NR-17/NR-36), mas como uma ferramenta de gestão. Será discutido como a adequação do ambiente de trabalho (físico, cognitivo e organizacional) reduz o absenteísmo, evita passivos trabalhistas e aumenta o engajamento das equipes, transformando o bem-estar em lucro e eficiência operacional.",
+      "vagas": 50,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "19:30",
+          "fim": "21:30",
+          "sala": "A201 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Tassia Batista Lima Ferreira"
+      ],
+      "responsaveis": [
+        "Paulo Roberto Rosa"
+      ]
+    },
+    {
+      "id": 333,
+      "titulo": "Manutenção Eletromecânica na Indústria atual, aplicação e principais desafios",
+      "modalidade": "Palestra",
+      "descricao": "Público: Somente alunos de Bacharelado em Engenharia Elétrica Técnico em Sistemas de Energias Renováveis.\nPrincípios básicos, prevenção de falhas, segurança operacional, e Aumento da confiabilidade dos equipamentos.",
+      "vagas": 60,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2026-10-28",
+          "dataBr": "28/10/2026",
+          "inicio": "19:30",
+          "fim": "20:30",
+          "sala": "A213 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Dulcez Assis"
+      ],
+      "responsaveis": [
+        "Ana Carolina Bueno Borges"
+      ]
+    },
+    {
+      "id": 239,
+      "titulo": "Git Avançado: Merge, Conflitos e Workflow (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nVoltado para estudantes que já possuem familiaridade com os comandos básicos, este minicurso visa aprofundar os conhecimentos em técnicas avançadas de gerenciamento de código em ambientes colaborativos. O curso abrange os conteúdos de ramificação e fusão de código, detalhando o funcionamento prático e as diferenças estratégicas entre os comandos de integração. Os participantes aprenderão a identificar, analisar e solucionar conflitos de forma segura, além de compreender o funcionamento de fluxos de trabalho amplamente adotados pela indústria de software.",
+      "vagas": 20,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A210 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Larissa Biliazzi",
+        "Leo Martelli",
+        "Luana Satiro Sakai"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 272,
+      "titulo": "Introdução a Orientação a Objetos com Java (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação e Técnico Integrado Informática. \n\nIntrodução aos principais conceitos de Orientação a Objetos com Java, abordando classes, objetos, herança, interfaces, encapsulamento e polimorfismo, com exemplos práticos.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Ian Freitas Negrão",
+        "Lucas Cano Puerta",
+        "Rafael Crispim Lopes"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 342,
+      "titulo": "JavaScript Básico do Zero: Aprenda a Programar",
+      "modalidade": "Oficina",
+      "descricao": "Publico-alvo: Somente para o Técnico Integrado informática\n\nAprenda JavaScript do zero e dê seus primeiros passos no mundo da programação! \n\nNeste curso, você conhecerá os principais conceitos da linguagem JavaScript, aprendendo de forma simples e prática como criar códigos, trabalhar com variáveis, operadores, funções, condicionais e estruturas de repetição.",
+      "vagas": 24,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Gabriel Pontel de Mori",
+        "Robert Tavera Rodrigues",
+        "Tobias Rafael da Silva Rosa",
+        "Adrian da Silva Alvarenga"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 346,
+      "titulo": "Movimento IF – Esporte, Saúde e Integração!",
+      "modalidade": "Oficina",
+      "descricao": "Publico: Apenas para os Técnicos Integrado. \nA oficina Movimento IF incentiva a prática de esportes no ginásio, promovendo saúde, bem-estar, diversão, trabalho em equipe e socialização, valorizando o respeito, a cooperação e o espírito esportivo.",
+      "vagas": 100,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "C104 – Ginásio Poliesportivo"
+        }
+      ],
+      "ministrantes": [
+        "Alexandre Ferreira Pereira de Oliveira",
+        "Mariana Fonseca"
+      ],
+      "responsaveis": [
+        "Bruno Cesar Vani"
+      ]
+    },
+    {
+      "id": 349,
+      "titulo": "Do desenho à modelagem e representação em 3D",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Edificações, Técnico Edificações e Técnico em Designer de Interiores. \n\nO minicurso apresenta os fundamentos da modelagem e representação tridimensional, conduzindo os alunos desde a construção inicial do espaço até a elaboração de uma apresentação visual do projeto. Desta maneira, os alunos irão criar e organizar um modelo tridimensional simples no SketchUp, utilizando ferramentas básicas de desenho e modelagem, inserir elementos e materiais, organizar o ambiente e produzir vistas para apresentação do projeto.",
+      "vagas": 40,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "09:00",
+          "fim": "12:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "João Victor Moitinho Roncon"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 309,
+      "titulo": "Contação da história A quase morte de Zé Malandro",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente pedagogia. \n\nTendo como objetivo proporcionar um momento de apreciação literária, valorização da história e desenvolvimento da oralidade, da expressão e da participação coletiva, será realizada uma contação jogral da obra “A Quase Morte de Zé Malandro”, de Ricardo Azevedo.\nA proposta, organizada de maneira coletiva, contará com a participação de uma narradora e das demais bolsistas do grupo, que representarão os diferentes personagens da história, lendo suas falas e utilizando-se de entonações, expressões e diferentes vozes para caracterizar as personagens e favorecer o envolvimento das crianças.\nTambém serão realizadas perguntas antes, durante e após a história, buscando envolver da melhor forma as crianças com a narrativa, estimulando a formulação de hipóteses, a compreensão dos acontecimentos e a expressão de suas percepções e interpretações acerca da obra.\nA contação de histórias constitui uma importante prática de mediação da leitura, especialmente por possibilitar que as crianças tenham contato com a literatura de maneira significativa, lúdica e compartilhada. Nesse sentido, a leitura literária não se restringirá à compreensão do enredo, mas buscará favorecer a construção de sentidos pelas crianças, considerando suas experiências, conhecimentos e diferentes formas de interpretar a narrativa.…",
+      "vagas": 210,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "10:00",
+          "fim": "11:00",
+          "sala": "EX05 – Escola Estadual Prof. Adelino C.  Guimaro"
+        }
+      ],
+      "ministrantes": [
+        "Aletéia Eleuterio Alves Chevbotar"
+      ],
+      "responsaveis": [
+        "Aletéia Eleuterio Alves Chevbotar"
+      ]
+    },
+    {
+      "id": 307,
+      "titulo": "Feira do Conhecimento",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente pedagogia. \n\nO projeto “Detetives do Saber”, desenvolvido pelo PIBID-Pedagogia busca promover a alfabetização, letramento e vivências científicas por meio de atividades investigativas e interdisciplinares. As crianças são incentivadas a observar, questionar, experimentar, pesquisar e registrar suas descobertas, relacionando os conhecimentos escolares ao cotidiano. Como culminância do projeto, será realizada uma Feira do Conhecimento no Instituto Federal de Educação, Ciência e Tecnologia de São Paulo – Campus Presidente Epitácio, com uma exposição dos trabalhos e produções desenvolvidos pelas crianças. Durante a visita, elas também conhecerão o Campus e participarão de atividades realizadas pelos bolsistas do PIBID, compartilhando e valorizando as aprendizagens construídas ao longo do projeto.",
+      "vagas": 60,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "13:00",
+          "fim": "15:00",
+          "sala": "E102 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Aletéia Eleuterio Alves Chevbotar"
+      ],
+      "responsaveis": [
+        "Aletéia Eleuterio Alves Chevbotar"
+      ]
+    },
+    {
+      "id": 323,
+      "titulo": "5º TRIF PEP",
+      "modalidade": "Oficina",
+      "descricao": "Publico: Todos. \n\nTorneio de Robótica do IFSP Presidente Epitácio",
+      "vagas": 200,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "C104 – Ginásio Poliesportivo"
+        }
+      ],
+      "ministrantes": [
+        "Ricardo Fernando Nunes"
+      ],
+      "responsaveis": [
+        "Ana Carolina Bueno Borges"
+      ]
+    },
+    {
+      "id": 247,
+      "titulo": "Automação Linux e Shell Script na prática (AE)",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Bacharelado em Ciência da Computação. \n\nO mini curso de automação Linux e SHell Script na prática é voltado para quem quer aprender a criar scrips úteis para otimizar tarefas do dia a dia no terminal. Você vai entender os conceitos essenciais do linux e terminal, aprender a escrever e executar shell scripts e aplicar automações para aumentar a produtividade.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Robson Brito Santos",
+        "Pietro Dos Santos Mizael Mello"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 352,
+      "titulo": "Do 2D ao BIM: primeiros passos no Revit",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Técnico Integrado Edificações, Técnico Edificações e Técnico de designer de interiores. \n\nO minicurso apresenta aos alunos dos cursos Técnicos em Edificações e em Design de Interiores os fundamentos do Revit e da metodologia BIM, por meio de uma atividade prática de modelagem de um pequeno projeto arquitetônico. Durante a atividade, os participantes conhecerão a interface e os principais recursos do software, desenvolvendo um modelo com paredes, portas, janelas, ambientes e mobiliário.  Ao final, os alunos aprenderão a gerar diferentes representações a partir do modelo, como planta baixa, cortes, elevações e vistas 3D, compreendendo como uma alteração realizada no modelo pode se refletir nas demais representações do projeto. O minicurso terá caráter introdutório e essencialmente prático, proporcionando aos participantes uma primeira experiência com o fluxo de trabalho BIM e suas aplicações nas áreas de Edificações e Design de Interiores.",
+      "vagas": 30,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "14:00",
+          "fim": "17:00",
+          "sala": "A209 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Davi Leonardo Bezerra"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 289,
+      "titulo": "Pensamento Matemático: uma abordagem dinâmica através da resolução de problemas",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Aberto a todos os cursos\n\nEsta oficina tem como objetivo compartilhar o estudo realizado em um projeto de pesquisa júnior ainda em desenvolvimento, no qual aborda o conceito do pensamento matemático desenvolvido nas escolas e como a Resolução e Proposição de Problemas auxiliam nas dificuldades dos estudantes em Matemática. Após essa contextualização, serão abordados exercícios de olimpíadas e de vestibulares para estimular os alunos a praticarem os conceitos abordados durante a oficina.",
+      "vagas": 20,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "B108 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Livia Maria Pereira de Almeida",
+        "Isabela Yukari Doescher Kimura"
+      ],
+      "responsaveis": [
+        "Mauricio Cesar Danziato"
+      ]
+    },
+    {
+      "id": 290,
+      "titulo": "Musicalizando com a Libras",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente alunos de pedagogia. \n\nA atividade será voltada para vocabulário em libras através da música. No ritmo de uma canção as notas e melodias pode dar sentido ao ouvinte, assim podemos estimular através do ritmo o vocabulário em Libras, onde no final da oficinal teremos uma canção pronta e um repertório de vocabulário",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "sala": "A213 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Pricila Paixão Martins Rosa"
+      ],
+      "responsaveis": [
+        "Pricila Paixão Martins Rosa"
+      ]
+    },
+    {
+      "id": 288,
+      "titulo": "Escritas de si, memórias e autoria feminina: entre a autobiografia e a autoficção  - (Sem ministrante)",
+      "modalidade": "Palestra",
+      "descricao": "Público alvo: Somente alunos de Letras. \n\nA palestra propõe uma reflexão sobre as relações entre mulheres, memória e literatura, tomando a escrita de autoria feminina como espaço de construção, elaboração e circulação de experiências. A palestra também pretende discutir a autoria feminina como uma forma de ocupação do espaço público da palavra.",
+      "vagas": 60,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Mariani Montanhini da Silva"
+      ],
+      "responsaveis": [
+        "Anita Luisa Fregonesi de Moraes"
+      ]
+    },
+    {
+      "id": 337,
+      "titulo": "Formação Profissional Competência e Valores como Base para o Mercado de Trabalho: Os pilares para o sucesso para o mercado de trabalho",
+      "modalidade": "Palestra",
+      "descricao": "Público: Somente para alunos de Técnico em Processo Gerenciais e Técnico em Comércio. \nA palestra destaca a importância do conhecimento técnico, da classificação contínua e das atitudes profissionais para atender às demandas do mercado de trabalho e construir uma carreira de sucesso, relacionando conhecimento e experiências práticas às exigências profissionais atuais.",
+      "vagas": 80,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "B104 – Laboratório de Física"
+        }
+      ],
+      "ministrantes": [
+        "Plínio Luis Coimbra de Pauli"
+      ],
+      "responsaveis": [
+        "Paulo Roberto Rosa"
+      ]
+    },
+    {
+      "id": 299,
+      "titulo": "Oficina de musicalização",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Somente alunos de Pedagogia. \n\nA oficina “Musicando, Jogando e Musicalizando” foi elaborada com o propósito de proporcionar aos educadores experiências práticas e significativas no campo da educação musical, oferecendo possibilidades para que a música esteja presente no cotidiano escolar de maneira lúdica, criativa e acessível. A proposta parte do princípio de que fazer música não significa apenas aprender conceitos musicais, mas também ouvir, experimentar, movimentar-se, criar, perceber, expressar-se e interagir com o outro. Por meio de jogos musicais, percussão corporal, leitura rítmica, apreciação musical, exploração de instrumentos e atividades de percepção sonora, os participantes terão a oportunidade de vivenciar diferentes elementos constitutivos da música. A oficina também busca contribuir para que os educadores se sintam mais seguros para desenvolver experiências musicais com seus estudantes, utilizando recursos simples e estratégias que possam ser adaptadas às diferentes faixas etárias e realidades escolares.",
+      "vagas": 35,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B107 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Helen Cristina Coelho de Oliveira"
+      ],
+      "responsaveis": [
+        "Aletéia Eleuterio Alves Chevbotar",
+        "Fernando Marcelo Olmo",
+        "Gisele Alves de sa",
+        "Juliana Aparecida Matias Zechi"
+      ]
+    },
+    {
+      "id": 316,
+      "titulo": "Oficina-Sinais que Contam Histórias: Literatura Infantil, Expressão Visual e Libras na Pedagogia.",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Pedagogia. \n\nA oficina traz uma proposta prática, leve e interativa para introduzir os licenciandos em Pedagogia ao universo da literatura infantil bilíngue e inclusiva. Partindo da perspectiva da pedagogia visual, a atividade explora como a expressão facial, a corporatização e os elementos fundamentais da Libras enriquecem a contação de histórias para crianças surdas e ouvintes.\n\nOs participantes vivenciarão dinâmicas de desinibição expressiva, jogos visuais e momentos de construção coletiva, aprendendo a adaptar narrativas clássicas e contemporâneas em recursos pedagógicos dinâmicos, acessíveis e envolventes para a sala de aula.",
+      "vagas": 35,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "E102 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Alaim Cesar Teles Junior",
+        "Graziele Telles Godoy"
+      ],
+      "responsaveis": [
+        "Aletéia Eleuterio Alves Chevbotar",
+        "Fernando Marcelo Olmo",
+        "Gisele Alves de sa",
+        "Juliana Aparecida Matias Zechi"
+      ]
+    },
+    {
+      "id": 317,
+      "titulo": "Representação 3D aplicada a Projetos de Edificações e Interiores",
+      "modalidade": "Minicurso",
+      "descricao": "Público alvo: Somente alunos de Edificações\n\nO presente minicurso possui como objetivo criar e organizar um modelo tridimensional simples no SketchUp, utilizando ferramentas básicas de desenho e modelagem, inserir elementos e materiais, organizar o ambiente e produzir vistas para apresentação do projeto. A atividade terá caráter introdutório e essencialmente prático, proporcionando aos estudantes uma experiência introdutória com o processo de modelagem tridimensional aplicado às áreas de Edificações e Design de Interiores.",
+      "vagas": 40,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Luana Tavares da Silva",
+        "Maria Eduarda Vieira da Silva"
+      ],
+      "responsaveis": [
+        "Verônica Freitas"
+      ]
+    },
+    {
+      "id": 306,
+      "titulo": "Resolução de Problemas não convencionais",
+      "modalidade": "Oficina",
+      "descricao": "Público alvo: Pedagogia. \n\nA atividade proporá momentos de reflexão  e ampliação de conhecimentos referentes ao ensino de Matemática, em específico ao uso da Resolução de Problemas não convencionais. O objetivo principal é analisar, dialogar, discutir e principalmente ressignificar e possibilitar práticas de ensino que estimulem o pensamento matemático dos/das estudantes dos anos iniciais do Ensino Fundamental.",
+      "vagas": 35,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B102 – Brinquedoteca"
+        }
+      ],
+      "ministrantes": [
+        "Natiele Silva Lamera"
+      ],
+      "responsaveis": [
+        "Gisele Alves de sa"
+      ]
+    },
+    {
+      "id": 334,
+      "titulo": "Do chão de fábrica à liderança: minha trajetória no setor elétrico",
+      "modalidade": "Palestra",
+      "descricao": "Público: Somente alunos de Bacharelado em Engenharia Elétrica e Técnico em Sistemas de Energias Renováveis.\nFormado em Eletrotécnica e Engenharia Elétrica pelo IFSP-PEP, o palestrante conta como saiu da graduação, passou pela experiência como técnico e chegou à posição de supervisor",
+      "vagas": 60,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2026-10-29",
+          "dataBr": "29/10/2026",
+          "inicio": "19:30",
+          "fim": "20:30",
+          "sala": "B108 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "João Victor Trajano Pilan"
+      ],
+      "responsaveis": [
+        "Renan Tenorio Santos"
+      ]
+    },
+    {
+      "id": 330,
+      "titulo": "Mostra Científica, Cultural e Tecnológica",
+      "modalidade": "Roda de Conversa",
+      "descricao": "SALAS E HORARIOS É NECESSARIO CONSULTAR NO DIA.\nA atividade será realizada com a participação de todos, por isso não será necessário realizar inscrição ou cadastro prévio. TODOS PODERÃO participar normalmente, pois a atividade faz parte da programação e é destinada a todos os presentes.",
+      "vagas": 200,
+      "cargaHorariaMin": 600,
+      "horarios": [
+        {
+          "data": "2026-10-30",
+          "dataBr": "30/10/2026",
+          "inicio": "07:00",
+          "fim": "17:00",
+          "sala": "P101 – ATIVIDADE NO PATIO"
+        }
+      ],
+      "ministrantes": [],
+      "responsaveis": [
+        "Juliana Aparecida Matias Zechi"
+      ]
+    }
+  ]
+}

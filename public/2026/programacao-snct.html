@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programação da 23ª SNCT (2026) | IFSP Campus Presidente Epitácio</title>
+  <meta name="description" content="Programação pesquisável das 80 atividades da 23ª Semana Nacional de Ciência e Tecnologia (SNCT 2026) no IFSP Campus Presidente Epitácio (26 a 30 de outubro de 2026).">
+  <meta name="theme-color" content="#1e6b34">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
+  <script src="../assets/programacao.js?v=20261229" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="MCT – página inicial">
+        <span class="brand-mark" aria-hidden="true">MCT</span>
+        <span class="brand-text">
+          <strong>Instituto Federal de São Paulo</strong>
+          <span>Campus Presidente Epitácio</span>
+        </span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="../">Início</a></li>
+          <li><a href="./" aria-current="page">Edição 2026</a></li>
+          <li><a href="../2025/">Edição 2025</a></li>
+          <li><a href="../#anais">Anais</a></li>
+          <li><a href="../#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="edition-bar">
+    <div class="container edition-bar-inner">
+      <nav aria-label="Localização">
+        <ol class="breadcrumb">
+          <li><a href="../">Início</a></li>
+          <li><a href="./">Edição 2026 (14ª MC²T)</a></li>
+          <li aria-current="page">Programação SNCT</li>
+        </ol>
+      </nav>
+      <a class="edition-switcher" href="../2025/programacao-snct.html">Ver programação da SNCT 2025 (22ª SNCT / CNPq) &rarr;</a>
+    </div>
+  </div>
+
+  <nav class="subnav" aria-label="Seções da Edição 2026">
+    <div class="container">
+      <ul class="subnav-list">
+        <li><a href="./">Apresentação</a></li>
+        <li><a href="submissao.html">Submissão MCT</a></li>
+        <li><a href="programacao-mc2t.html">Programação MC²T</a></li>
+        <li><a href="programacao-snct.html" aria-current="page">Programação SNCT</a></li>
+        <li><a href="./#submissao-snct">Submissão SNCT</a></li>
+        <li><a href="./#organizacao">Organização</a></li>
+        <li><a href="./#certificados">Certificados</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero hero-sub" aria-labelledby="titulo-hero">
+      <div class="container">
+        <p class="eyebrow">23ª SNCT · 26 a 30 de outubro de 2026</p>
+        <h1 id="titulo-hero">Programação Semana Nacional de Ciência e Tecnologia – 2026</h1>
+        <p class="lead">Tema central: “Ciência Delas” · 80 atividades cadastradas entre oficinas, palestras, minicursos, mesas-redondas e rodas de conversa.</p>
+      </div>
+    </section>
+
+    <section id="atividades" class="section section-alt" aria-labelledby="titulo-atividades" data-snct-src="../data/snct-2026.json">
+      <div class="container">
+        <h2 id="titulo-atividades">Atividades da programação (23ª SNCT – 2026)</h2>
+
+        <form class="filters" role="search" aria-label="Filtrar atividades da SNCT 2026">
+          <div class="field field-grow">
+            <label for="busca-snct">Buscar</label>
+            <input id="busca-snct" name="q" type="search" placeholder="Título, palestrante, sala, tema…" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="filtro-dia">Dia</label>
+            <select id="filtro-dia" name="dia">
+              <option value="">Todos os dias</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="filtro-modalidade">Modalidade</label>
+            <select id="filtro-modalidade" name="modalidade">
+              <option value="">Todas as modalidades</option>
+            </select>
+          </div>
+          <div class="field field-action">
+            <button type="reset" class="btn btn-ghost" id="limpar-snct">Limpar</button>
+          </div>
+        </form>
+
+        <p id="status-snct" class="status" role="status" aria-live="polite">Carregando programação…</p>
+        <ul id="lista-snct" class="activity-grid" aria-labelledby="titulo-atividades"></ul>
+
+        <noscript>
+          <p class="state state-error">É necessário habilitar o JavaScript para exibir e filtrar as atividades da SNCT 2026.</p>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p><strong>Instituto Federal de Educação, Ciência e Tecnologia de São Paulo</strong><br>
+        Campus Presidente Epitácio – Presidente Epitácio/SP · ISSN 2675-9241</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../">Início</a></li>
+        <li><a href="./">Edição 2026</a></li>
+        <li><a href="../2025/">Edição 2025</a></li>
+        <li><a href="../#anais">Anais</a></li>
+        <li><a href="../#contato">Contato</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,849 @@
+{
+  "titulo": "Programação das Apresentações da 14ª Mostra Científica, Cultural e Tecnológica (MC²T)",
+  "data": "Sexta-feira, 30/10/2026",
+  "observacoes": [
+    "Os apresentadores devem estar presentes na sessão com 10 minutos de antecedência. A ordem das apresentações será definida pelo mediador.",
+    "As apresentações terão duração máxima de 15 minutos, seguidas de 5 minutos para arguição, totalizando 20 minutos por trabalho.",
+    "Não é obrigatório o uso do modelo de apresentação disponibilizado no site do evento. Os apresentadores poderão utilizar o modelo que considerarem pertinente.",
+    "Caso o mesmo apresentador tenha dois trabalhos no mesmo horário, em sessões distintas, deverá comunicar o mediador, ao chegar à sala, para ser o primeiro a apresentar nesta sessão e, em seguida, dirigir-se à outra sessão para apresentar o segundo trabalho.",
+    "Os autores externos (de outros campi, instituições etc.) identificados foram alocados em sessões por videoconferência, de modo a facilitar a participação, considerando a distância, os custos de deslocamento e outros fatores.",
+    "Os autores com trabalhos alocados em sessões por videoconferência devem acompanhar o e-mail imediatamente antes e durante a sessão. Caso ocorra algum imprevisto com a videoconferência, o mediador enviará as orientações necessárias por e-mail, incluindo, se necessário, um novo link de acesso."
+  ],
+  "sessoes": [
+    {
+      "numero": 1,
+      "cabecalho": "Sessão 1: Sala A201",
+      "local": "Sala A201",
+      "mediacao": "Ricardo Fernando Nunes",
+      "horario": "8h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "8h30",
+          "titulo": "AG-NewsNet: Rede LSTM para Classificação de Notícias",
+          "autores": "Lucas Tadashi Guimarães Inoue; Richard Fernando dos Santos Mariano; José Guilherme Magalini Santos Decanini"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Aprendizado do Operador Neural de Fourier para Condução de Calor Induzida por Onda Eletromagnética",
+          "autores": "Gustavo Morato de Marchi Soares; José Guilherme Magalini Santos Decanini"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Classificação de Doenças em folhas de Batata Utilizando Redes Neurais Convolucionais",
+          "autores": "Tiago Mattos Amaro; José Guilherme Magalini Santos Decanini"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Sistema de Identificação de Sinais de LIBRAS",
+          "autores": "Lucas Rapouso da Silva; Uirá da Cruz Lopes; José Guilherme Magalini Santos Decanini"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Melhorias e Otimizações na Detecção de Cicatrizes de Queimadas Automatizada via Sensoriamento Remoto com Delta NBR",
+          "autores": "Welinton Fernando dos Santos"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Desenvolvimento de controlador PID para protótipo de veículo robótico utilizando sensor ultrassônico e plataforma Micro:Bit",
+          "autores": "Lucas Rapouso da Silva; João Victor de Freitas Prieto; Murilo Augusto da Costa Ferreira; Uirá da Cruz Lopes; Leonardo Ataide Carniato"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "cabecalho": "Sessão 2: Sala A202",
+      "local": "Sala A202",
+      "mediacao": "Vinicius Cherobin Cabral",
+      "horario": "8h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "8h30",
+          "titulo": "Projeto de Suporte Acadêmico em Instalações Elétricas: fortalecimento das práticas de ensino e aprendizagem nos cursos de Engenheria e Técnicos",
+          "autores": "Leticia Sayuri Funai Duarte; Marcos Henrique Soares Ferreira; Vinicius Cherobin Cabral"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "SIMULAÇÃO DE DRONES E DIRETRIZES PARA IMPLANTAÇÃO DE UM LABORATÓRIO DE VANTs no IFSP PEP",
+          "autores": "Evellyn da Silva Gomes; Tiago Veronese Ortunho"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "SISTEMA AUTOMÁTICO DE COLETA SELETIVA",
+          "autores": "Ana Beatriz Santos Silva; Davi Soares Ortiz; Júlia Fernandes Correia; Ketellyn Nicoly Batista de Oliveira; Luiz Fernando Ribeiro de Farias; Yago de Lima Cardoso; Willians França Leite"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Desenvolvimento de um sistema automatizado de irrigação baseado no monitoramento da umidade do solo",
+          "autores": "Davi Kenji Horie Kurak; Ana Carolina Bueno Borges"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Robô coletor controlado por aplicativo: desenvolvimento de um protótipo mecatrônico para coleta e identificação de materiais",
+          "autores": "Ana Clara Dos Santos Miranda; Emily Larissa Pinheiro dos Santos; Natalia Miguel Balbuena; Pedro Henrique Pereira Da Silva; Rafaela Arjol de Gois Silva; Ricardo Fernando Nunes; Willians França Leite"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Projeto Integrador: Desenvolvimento de Robô de Busca e Resgate",
+          "autores": "Christian Antônio Del Rio de Matos; Estefan Fonseca Bastos Colletti; Kauã Matheus Thomas Bariani; Marcio Ledesma Júnior; Maria Eduarda Felix dos Santos; Natalia dos Santos Oliveira; Willians França Leite"
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "cabecalho": "Sessão 3: Sala B102",
+      "local": "Sala B102",
+      "mediacao": "Bruno César Vani",
+      "horario": "8h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "8h30",
+          "titulo": "Introdução à Lógica de Programação por meio da Ferramenta Scratch: uma abordagem lúdica para o ensino de conceitos computacionais.",
+          "autores": "Bianca Martinelli Amaro; Daniel Lins de Oliveira; Robson Brito Santos; Taylor Gabriel de Oliveira Lima; Ricardo César Câmara Ferrari"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Desenvolvimento de Sistema de Calibração e Controle para Drone com ESP32",
+          "autores": "André P. França Filho; Ricardo César Câmara Ferrari"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Sistema de Visão Computacional para Reconhecimento de Pisos Táteis e Orientação de Pessoas com Deficiência Visual",
+          "autores": "Kauan Silva Camargo; André Luís Olivete"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Rastreamento e Detecção de Quedas de Idosos e Pacientes com Alzheimer",
+          "autores": "Adryan Luis Pereira Lima dos Santos; Cesar Alberto da Silva; Anderson de Oliveira Castro"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "USO DE VISÃO COMPUTACIONAL E SERVIÇOS DE LOCALIZAÇÃO EM TECNOLOGIA ASSISTIVA MÓVEL",
+          "autores": "Yuri Silva de Aguiar; Bruno César Vani"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "CyclistSafe: sistema embarcado IoT para detecção de quedas e alerta de ciclistas",
+          "autores": "Pedro Lucas Calvo Baschoni; César Alberto da Silva; Anderson de Oliveira Castro"
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "cabecalho": "Sessão 4: Sala B103",
+      "local": "Sala B103",
+      "mediacao": "Ricardo Cesar Câmara Ferrari",
+      "horario": "8h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "8h30",
+          "titulo": "Fábrica de Software Acadêmica IFSP-PEP: Manutenção do Sistema de Gestão de Atas para Conselhos Pedagógicos e Deliberativo do IFSP-PEP",
+          "autores": "Guilherme M. da Silva; Léo Martelli; Danilo C. Carvalho; Andrea P. Jubileu"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Fábrica de Software Acadêmica IFSP-PEP Desenvolvimento do Sistema Auxiliar da Coordenadoria de Apoio ao Ensino (SACAE)",
+          "autores": "Pedro Henrique da S. Lopes; Sílvio V. Ramos; Welinton F. Santos; Andrea P. Jubileu; Marcelo R. Zorzan"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Fábrica de Software Acadêmica: desenvolvimento do Sistema Integrado de Gestão Pedagógica Inclusiva para o NAPNE",
+          "autores": "Fernando Lima Liberto Pedreira; Gabriel Pontel de Mori; João Pedro Soares da Franca; Vilson Francisco Maziero; Andrea Padovan Jubileu"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Implantação e Manutenção do Sistema de Gestão Nutricional no IFSP-PEP: A Experiência da Fábrica de Software Acadêmica",
+          "autores": "Jorge Luiz Jesus Ferreira; Andrea Padovan Jubileu"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "MANUTENÇÃO E IMPLANTAÇÃO DO SISTEMA DE GERENCIAMENTO DO REGIME DE EXERCÍCIOS DOMICILIARES (GRED)",
+          "autores": "Cristian Trevelin Roefero; Andrea Padovan Jubileu"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Uso do sensoriamento remoto para acompanhamento de impactos ambientais sobre recursos hídricos",
+          "autores": "João Pedro Ortiz Camargo; Maria Eduarda Colares de Souza; Mariana Magri Alves de Souza"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Inteligência Artificial na Criação de Livros: Impactos na Autoria e na Literatura Contemporânea",
+          "autores": "Heloisa Estrogueia Cardoso da Silva; Nicole Emanuely Oliveira Nunes"
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "cabecalho": "Sessão 5: Sala B107",
+      "local": "Sala B107",
+      "mediacao": "César Alberto da Silva",
+      "horario": "8h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "8h30",
+          "titulo": "Operacionalização de sistema de análise de dados GNSS correlacionando com Técnicas de Storytelling com dados",
+          "autores": "Vitor Yudi Onimaru; Bruno Cesar Vani; João Francisco Galera Monico"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "RTKLIB e Índices Geomagnéticos: Ferramentas para Análise do Posicionamento GNSS",
+          "autores": "Luiza Oliveira dos Santos; Bruno César Vani"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Integração Multissensorial da Neutrosfera: Banco de Dados e Visualização Interativa no NEPTool",
+          "autores": "Felipe Alves Sodré; Bruno Cesar Vani; Tayná Aparecida Ferreira Gouveia"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Avaliação de um modelo híbrido SARIMAX-LSTM em séries temporais para previsões de casos de dengue no município de São Paulo",
+          "autores": "Guilherme Vinicius Tanaka Nunes; Claudio Maximiliano Zaina"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Análise de redes de correlação entre ativos da B3: identificação de clusters setoriais e análise de risco",
+          "autores": "Eduardo dos Santos Carvalho; Cláudio Maximiliano Zaina"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Um modelo para esteganografia em imagens digitais utilizando WGAN",
+          "autores": "Breno Wille Bezerra Correia; Kleber Manrique Trevisani"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Análise da eficiência energética e emissão de gases de efeito estufa em residências do município de Presidente Epitácio - SP",
+          "autores": "Maria Eduarda Oliveira Muchiutti; Melissa Marchiani Palone Zanatta"
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "cabecalho": "Sessão 6: Sala B109",
+      "local": "Sala B109",
+      "mediacao": "Melissa Marchiani Palone Zanatta",
+      "horario": "8h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "8h30",
+          "titulo": "Minicurso de lógica de programação e introdução a programação para alunos da rede pública de Presidente Epitácio",
+          "autores": "Adryan Gabriel da Silva Souza; Renato Machado Lisboa; Otavio Leite Ribeiro; Vitor Yudi Onimaru; Melissa Marchiani Palone Zanatta"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Inclusão Digital e Acessibilidade no Ensino de Diagramas da UML",
+          "autores": "Guilherme Noboru Onishi Hirohara; Márcia Jani Cícero do Nascimento; Marco Ramon Silva Escudeiro; Alexandre Fernandes Curato"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Uso de Metodologias Ativas e de Tecnologias Digitais da Informação e Comunicação (TDICs) no Processo de Ensino-Aprendizagem",
+          "autores": "Guilherme Noboru Onishi Hirohar; Márcia Jani Cícero do Nascimento"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Desenvolvimento de uma Plataforma Web para Aprendizagem de Informática Básica e Programação",
+          "autores": "Gabriel Ferreira dos Santos Pimenta; Melissa Marchiani Palone Zanatta"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Utilização da ferramenta GameMaker para o ensino de programação de jogos",
+          "autores": "Luis Gabriel Mascarenhas dos Santos; Caio Rathlef Simao; Gustavo Fonseca Pretola; Henri Hermann Beauchamps; Hugo Kanashiro Aoki; Bruno Cesar Vani"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Memória Celular: Desenvolvimento de um Jogo Digital para Fixação Conceitual e Contextualização Histórica em Citologia",
+          "autores": "João Pedro Soares da Franca; Diego Soares Carvalho; Vilson Francisco Maziero"
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "cabecalho": "Sessão 7: Sala B110",
+      "local": "Sala B110",
+      "mediacao": "Marco Ramon Silva Escudeiro",
+      "horario": "8h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "8h30",
+          "titulo": "As tecnologias assistivas",
+          "autores": "Gianluca Roefero de Oliveira; Davi Martinho Alves Lima; Samuel de Azevedo Costa; Guilherme Hideki"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Sensoriamento Remoto: Eficácia dos Métodos de Correção Atmosférica",
+          "autores": "Miguel Henrique Santos Alencar; Laura Gabrielli de Souza Flores; Bruna Ramos Marinho; Bruno Cesar Vani"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "O futuro do trabalho na era da inteligência artificial: empregos em transformação e as competências do profissional de 2030",
+          "autores": "Rafael Ferraz; Lucas Fernando; José Correia; Daniel Ramos"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Sensoriamento Remoto: A Vulnerabilidade de Segurança Como Consequência do Monitoramento Excessivo de Informações",
+          "autores": "Isabella Helena Amorim de Oliveira; Izabelly Duarte Alves; Vitoria Gabriele Pontes"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "O IMPACTO DA IA NA ARTE CONTEMPORÂNEA: A IA PODE SUPERAR O SER HUMANO?",
+          "autores": "Guilherme José Gomes da Silva; Amanda Lopes Reis; Bruna Ramos Marinho; Bruno César Vani"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Sensoriamento Remoto para Monitoramento Ambiental",
+          "autores": "Shara Maryana de Deus Marcelino; Bianca Aguiar Santos"
+        },
+        {
+          "horario": "8h30",
+          "titulo": "Sensoriamento remoto para monitoramento ambiental: Uso de satélites, drones e sensores para coletar informações sobre a superfície terrestre sem contato direto com o objeto observado",
+          "autores": "Aldir Alexandre Pereira Vaz; Matheus Henrique Florêncio; Bruna Ramos Marinho; Bruno César Vani"
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "cabecalho": "Sessão 8: Sala B102",
+      "local": "Sala B102",
+      "mediacao": "Márcia Jani Cícero do Nascimento",
+      "horario": "14h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "14h30",
+          "titulo": "Doenças Tropicais Negligenciadas: Aplicações Tecnológicas para o Enfrentamento de Desigualdades em Saúde",
+          "autores": "Nicolas Pereira Luz da Silva; Bruno César Vani; Bruna Ramos Marinho"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Manutenção do Portal da Fábrica de Software Acadêmica do IFSP-PEP",
+          "autores": "Gabriel Rodrigues de Souza; Thaynara Alves; Andrea Padovan Jubileu"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Ampliação da divulgação científica na disciplina de astronomia através de softwares e recursos digitais acessíveis",
+          "autores": "Isabela Yukari Doescher Kimura; Bruna Ramos Marinho; Bruno César Vani"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Projeto de Curricularização da Extensão: Promoção do Minicurso: Ferramentas básicas do Google Workspace no Partiu IF",
+          "autores": "Felipe Alves Sodré; Maria Eduarda Oliveira Muchiutti; Mariana de Melo Figueira Britto; Miguel dos Anjos Aguiar; Marco Ramon Silva Escudeiro"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "CURRICULARIZAÇÃO DA EXTENSÃO: PYTHON APLICADO A ENERGIAS RENOVÁVEIS (ANÁLISE DE DADOS SOLARES E EÓLICOS) PARA O PROGRAMA ENERGIFE",
+          "autores": "Antônio Müller Sguarizi; Brandon Nascimento Saraiva; Henrique Breves Encarnação; Henrique Cicero Tolentino; Mateus do Nascimento Rodrigues; Marcia Jani Cicero do Nascimento"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "A EXPERIÊNCIA DISCENTE NA DISCIPLINA DE ESTRUTURAS DE DADOS: DIFICULDADES E CONTRIBUIÇÕES PARA A FORMAÇÃO ACADÊMICA",
+          "autores": "Pedro Lucas Palone Zanatta; Melissa Marchiani Palone Zanatta"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Curso de manutenção de computadores: uma ação extensionista para formação profissional de adolescentes",
+          "autores": "Claudio Roberto Cardoso Junior; Enzo Takashi Yoshihara Rocha; Mateus Rodrigues Rocha Ribeiro; Matheus Oliveira do Carmo; Márcia Jani Cícero do Nascimento"
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "cabecalho": "Sessão 9: Sala A202",
+      "local": "Sala A202",
+      "mediacao": "Andryos da Silva Lemes",
+      "horario": "14h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "14h30",
+          "titulo": "ANÁLISES DE ATAQUES FURTIVOS EM AMBIENTES NA INDÚSTRIA 4.0 ATRAVÉS DE CANAIS OCULTOS",
+          "autores": "Fernando B. Rodrigues; Tiago M. Amaro; Vitor H. da S. Lopes"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Análise da Aplicação do Gêmeo Digital na Supervisão e Monitoramento de Processos Produtivos na Indústria 4.0",
+          "autores": "Paulo Clementino Da Silva Filho; Gustavo Souza Magnani; Fernando Barros Rodrigues"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "ANÁLISE DO ARTIGO: TECNOLOGIA PARA APLICAÇÕES IOT EM TEMPO REAL.",
+          "autores": "Lucas Tadashi Guimarães Inoue; Felipe A. B. da Costa; Felipe V. Nicácio; Fernando Barros Rodrigues"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "VANTAGENS AO EMPREGAR CABEAMENTO CAT. 6A EM REDES CORPORATIVAS",
+          "autores": "Ana Caroline dos Santos; Callery Gabriel Santos Silva; João Vitor Popov; Fernando Barros Rodrigues"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Análise do Comportamento Espectral de Espelhos de Bragg e Microcavidades Ópticas e suas Aplicações na Engenharia Elétrica",
+          "autores": "Davi Leonardo Bezerra; Ana Carolina Bueno Borges; Walter Jaimes Salcedo"
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "cabecalho": "Sessão 10: Sala B110",
+      "local": "Sala B110",
+      "mediacao": "Antonio Marcos Tomé",
+      "horario": "14h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "14h30",
+          "titulo": "Futevôlei como Instrumento de Inclusão Social, Saúde e Formação Cidadã: Relato de um Projeto de Extensão",
+          "autores": "João Vitor Popov Esteves; Fernando Barros Rodrigues"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Driblando Desafios: Inclusão, Disciplina e Cidadania por meio do Basquete – 2ª Edição",
+          "autores": "Rafael Palaria Marcondes; José Guilherme Magalini Santos Decanini"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Projeto Socioeducativo de Iniciação em Artes Marciais, Lutas e Esportes de Combate",
+          "autores": "RODOLFO PAIVA COSTA; Dodi Nicolau Murad; Ricardo Cesar Camara Ferrari"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "O Jiu-Jitsu como Instrumento Socioeducativo: Análise do Impacto em Crianças e Adolescentes no Projeto de Extensão do IFSP – Câmpus Presidente Epitácio",
+          "autores": "RODOLFO PAIVA COSTA"
+        }
+      ]
+    },
+    {
+      "numero": 11,
+      "cabecalho": "Sessão 11: Link da Sala de Videoconferência: meet.google.com/dnj-ytbj-ijn",
+      "local": "Link da Sala de Videoconferência: meet.google.com/dnj-ytbj-ijn",
+      "mediacao": "Leonardo Ataide Carniato",
+      "horario": "14h30",
+      "link": "https://meet.google.com/dnj-ytbj-ijn",
+      "trabalhos": [
+        {
+          "horario": "14h30",
+          "titulo": "EXTRAÇÃO DE FREQUÊNCIA CARDÍACA VIA CÂMERA DE SMARTPHONE: UMA APLICAÇÃO DA TRANSFORMADA DISCRETA DE FOURIER EM SINAIS DE FOTOPLETISMOGRAFIA",
+          "autores": "Felipe B. Rocha; Gabriel O. Lima; Leonardo F. Vasconcelos; Camila D. Jesus"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "ENSINO-APRENDIZAGEM DE PROGRAMAÇÃO DE FORMA LÚDICA PARA ESTUDANTES DO ENSINO MÉDIO",
+          "autores": "Camila D. de Jesus; Patrícia G. de S. Freitas; Marluce S. Sousa; Giovanna F. da Silva; Hilare C. L. Costa; Nathália C. dos Santos; Micaella L. C. Vieira"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Práticas experimentais no ensino médio de ciências exatas e sua interface com a educação ambiental",
+          "autores": "Diego Barbosa Alves; Maria Cristina Rizk"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "\"Quem Sou Eu?\" Utilização de jogos pedagógicos no ensino de química",
+          "autores": "Eduarda Coelho Chiquitelli; Juliana Barretto de Toledo; João Henrique Saska Romero"
+        }
+      ]
+    },
+    {
+      "numero": 12,
+      "cabecalho": "Sessão 12: Link da Sala de Videoconferência: meet.google.com/acx-aote-ycf",
+      "local": "Link da Sala de Videoconferência: meet.google.com/acx-aote-ycf",
+      "mediacao": "Tiago Veronese Ortunho",
+      "horario": "14h30",
+      "link": "https://meet.google.com/acx-aote-ycf",
+      "trabalhos": [
+        {
+          "horario": "14h30",
+          "titulo": "Modelagem tridimensional de bovinos Nelore a partir de fotografias de smartphone para extração de medidas morfométricas",
+          "autores": "João Manuel Oliveira Pereira; Francisco Assis da Silva; Leandro Luiz de Almeida"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "PREDIÇÃO DE BACTEREMIA EM PACIENTES COM SEPSE POR REGRESSÃO LOGÍSTICA: AVALIAÇÃO INCREMENTAL DE MODELOS PREDITIVOS",
+          "autores": "Nicolle Rye Fukushima dos Santos; Ricardo Puziol de Oliveira"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Análise comparativa de desempenho: modelo clássico versus modelo híbrido quântico-clássico para diagnóstico de melanoma em imagens",
+          "autores": "João Paulo Saccomani de Freitas Bortolocce; Francisco Assis da Silva; Leandro Luiz de Almeida"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Estações fluviométricas e a disponibilidade hídrica superficial na região hidrográfica da vertente paulista do Rio Paranapanema",
+          "autores": "Letícia Vieira Santos; Maria Cristina Rizk"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "FATORES SOCIOAMBIENTAIS RELACIONADOS À TRANSMISSÃO DA LEISHMANIOSE VISCERAL CANINA E HUMANA NO MUNICÍPIO DE PRESIDENTE EPITÁCIO, SÃO PAULO",
+          "autores": "Lúcia de Fátima Henriques; André Hiozu Archangelo Okado; Laíse Alves Perin; Luíz Américo Corrêa; Marilena Oshima"
+        }
+      ]
+    },
+    {
+      "numero": 13,
+      "cabecalho": "Sessão 13: Sala A201",
+      "local": "Sala A201",
+      "mediacao": "Cléber Aparecido Rocha Dantas",
+      "horario": "14h30",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "14h30",
+          "titulo": "Planejamento de redes de água utilizando modelos de programação linear inteira mista",
+          "autores": "Natalia dos Santos Oliveira; Diego Nunes da Silva"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Um modelo de otimização não-linear para o problema de fluxo de carga em sistemas elétricos de potência",
+          "autores": "Arthur Gomes Ferreira; Diego Nunes da Silva"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "EXPERIÊNCIA INVESTIGATIVA: ADAPTAÇÃO E APLICAÇÃO DO EXPERIMENTO SOBRE CONTAMINAÇÃO POR METAIS TÓXICOS EM AULAS DO ENSINO MÉDIO DE UMA ESCOLA PÚBLICA",
+          "autores": "Leticia Souza Lemos; Danielle das Chagas Santos; Gustavo Bizarria Gibin"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Pensamentos Matemáticos explorados nas competições científicas ofertadas aos estudantes do Ensino Médio do IFSP/PEP: um estudo dos arquivos de provas do biênio 2024-2025",
+          "autores": "Livia Maria Pereira de Almeida; Kelvin Rafael Rodrigues de Oliveira"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Fundamentos de Matemática: Um Relato de Experiência sobre Monitoria Acadêmica no IFSP Câmpus Presidente Epitácio",
+          "autores": "Mateus do Nascimento Rodrigues"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "A importância do projeto de monitoria de fundamentos de matemática e cálculo diferencial integral para alunos dos Cursos de Ciência da Computação e Engenharia Elétrica",
+          "autores": "Rhayane Lozano Silva; Marcos do Nascimento"
+        },
+        {
+          "horario": "14h30",
+          "titulo": "Quemofobia: os perigos da desinformação científica nas redes sociais",
+          "autores": "Mateus Cavalcante Tesima"
+        }
+      ]
+    },
+    {
+      "numero": 14,
+      "cabecalho": "Sessão 14: Sala A201",
+      "local": "Sala A201",
+      "mediacao": "Verônica de Freitas",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "HABITAR NA TERRA DO SOL POENTE: DIAGNÓSTICO DO CONJUNTO HABITACIONAL JARDIM DAS FLORES EM PRESIDENTE EPITÁCIO/SP",
+          "autores": "Izabelly Santos Da Silva; Fabrícia Mitiko Ikuta"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Poltrona Mole: Conforto, Cultura e Inovação no Design Nacional",
+          "autores": "Monik Evilin Flores; Ana angélica Querino Murai; Verônica de Freitas"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "O Clássico Reinventando",
+          "autores": "Josafá Matheus Silva Valenza; Lilian Cristina Alves Bezerra; Valdir Matos Cavalcanti; Verônica de Freitas"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "MARCENARIA BARAÚNA: DESING VERNACULAR",
+          "autores": "Jaqueline Andrade; Pamela Ricci; Thais Fias da Silva; Verônica de Freitas"
+        }
+      ]
+    },
+    {
+      "numero": 15,
+      "cabecalho": "Sessão 15: Sala A202",
+      "local": "Sala A202",
+      "mediacao": "Natália Gerlack Guerrer",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "INFRAESTRUTURA DE COLETA SELETIVA NO IFSP– CAMPUS PRESIDENTE EPITÁCIO: DIAGNÓSTICO OPERACIONAL",
+          "autores": "Eliane Chuba Machado Rolniche; Cleise Andreia Rosa da Silva Camargo; Ricardo Baldon Pereira; Fabio Luciano Violin"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Gestão de resíduos na área do aterro sanitário encerrado de Presidente Epitácio (SP)",
+          "autores": "Eliane Chuba Machado Rolniche; Cleise Andreia Rosa da Silva Camargo; Maria Cristina Rizk"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "MEMÓRIA, TERRITÓRIO E EDUCAÇÃO NA CONSTRUÇÃO DE UMA MULHER NA CIÊNCIA",
+          "autores": "Eliane Chuba Machado Rolniche"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Impactos Socioambientais e Econômicos de parques eólicos no Brasil",
+          "autores": "Hyasmin Vitoria Barbosa Brunetti; Ana Carolina Bueno Borges; Vinicius Cherobin Cabral"
+        }
+      ]
+    },
+    {
+      "numero": 16,
+      "cabecalho": "Sessão 16: Sala B107",
+      "local": "Sala B107",
+      "mediacao": "Aletéia Eleutério Alves Chevbotar",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "PRÁTICAS LÚDICAS E INTERDICIPLINARES NA EDUCAÇÃO INFANTIL: EXPERIÊNCIAS PEDAGÓGICAS DESENVOLVIDAS NO ÂMBITO DO PIBID",
+          "autores": "Beatriz Monteiro Negrão; Mileny Delmiro de Oliveira"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "PIBID e Formação Docente: Experiências com Práticas de Alfabetização e Letramento na Educação Infantil",
+          "autores": "Luana Correa; Rayssa Beatriz Corrêa Generoso; Ana Paula Batista da Silva; Aletéia Eleuterio Alves Chevbotar"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "PRÁTICAS LÚDICAS NO PROCESSO DE ALFABETIZAÇÃO: EXPERIÊNCIAS VIVENCIADAS NO PIBID",
+          "autores": "Anna Carolina Bispo Guimrães Alves"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "ALFABETIZAÇÃO COM SENTIDO: JOGOS DE RIMAS E GÊNEROS TEXTUAIS NA EVOLUÇÃO DAS HIPÓTESES DE ESCRITA DE CRIANÇAS EM PROCESSO DE RECOMPOSIÇÃO DE APRENDIZAGEM",
+          "autores": "Josemeire de Souza Pierre; Yasmin Schio Rodrigues do Nascimento; Aline Pereira de lima"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Radionovela na Escola: Uma Experiência Pedagógica para o Desenvolvimento da Fluência Leitora",
+          "autores": "Sergio Murillo Nascimento de Souza; Vanessa Maisa Balbino Ribeiro"
+        }
+      ]
+    },
+    {
+      "numero": 17,
+      "cabecalho": "Sessão 17: Sala B110",
+      "local": "Sala B110",
+      "mediacao": "Roger Eduardo Silva Santos",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "Curadoria cinematográfica decolonial: por um (re)pensar a filosofia a partir de temas étnico-raciais",
+          "autores": "Maicon José Fortunato; Nathaliê Maria Grassi Evangelista"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "COMUNIDADE DE APRENDIZAGEM EM ALFABETIZAÇÃO: EXPERIÊNCIAS E REFLEXÕES SOBRE A PRÁTICA PEDAGÓGICA DE UMA ACÃO EXTENSIONISTA",
+          "autores": "JOAO PEDRO TELES CARDOSO; Angela Lopes Pereira; Carla Roberta dos Santos; Jaqueline Barboza Santos Rodrigues; Yasmin Schio Rodrigues do Nascimento; Aline Pereira Lima; Gisele Alves de Sa"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Quem tem medo de assombração? Um relato de experiência sobre histórias de terror no PIBID",
+          "autores": "Amanda Stephanni da Costa; Juliana Miranda Garbin; Vanessa Kaus Amaro Martinelli; Julia de Abreu Sousa; Aline Pereira Lima"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "CLIMA ESCOLAR, CONVIVÊNCIA E APRENDIZAGEM: UMA ANÁLISE DAS RELAÇÕES NO CONTEXTO ESCOLAR",
+          "autores": "Taynara dos Santos Braga; Juliana Aparecida Matias Zechi"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Detetives do Saber: Projeto do PIBID em uma perspectiva alfabetizadora",
+          "autores": "Fabrícia Moreira Dias; João Pedro Teles Cardoso; Natalye Portugal Clementino dos Santos; Rayra Mendes do Nascimento; Aline Pereira Lima"
+        }
+      ]
+    },
+    {
+      "numero": 18,
+      "cabecalho": "Sessão 18: Sala B102",
+      "local": "Sala B102",
+      "mediacao": "Paulo Roberto Rosa",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "O uso de sistemas ERP na melhoria da gestão industrial",
+          "autores": "Lynkon Cardoso de Souza; Roberto Junior Gregorio Albuquerque Silva"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "PROJETO DE NEGÓCIO NO SEGMENTO DE FESTAS \"PEGUE E MONTE\" E BRINDES PERSONALIZADOS",
+          "autores": "Leticia Ferreira Aguiar; Caio Felipe Lopes Lima; Natalia Rodrigues Nunes; Paulo Roberto Rosa"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "A importância do setor de patrimônio na Prefeitura de Presidente Epitácio: um relato de experiência",
+          "autores": "Edson Polo de Oliveira"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "A IMPORTÂNCIA DO NETWORKING NA ELABORAÇÃO E NO DESENVOLVIMENTO DE UM PLANO DE NEGÓCIOS",
+          "autores": "Ana Caroline Gomes Silva; Melissa Liss"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Índice de Preços Joia Ribeirinha (IPJR): apresentação dos números no período de maio de 2023 a agosto de 2026",
+          "autores": "Paulo Roberto Rosa"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "O IMPACTO DO GERENCIAMENTO DE MUDANÇAS NA EFICIÊNCIA PRODUTIVA: UM ESTUDO DE CASO SOBRE A EMPRESA ALPHA",
+          "autores": "Nathalia Barbosa da Luz"
+        }
+      ]
+    },
+    {
+      "numero": 19,
+      "cabecalho": "Sessão 19: Sala B103",
+      "local": "Sala B103",
+      "mediacao": "Isis Ferreira",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "A MANUTENÇÃO DO STATUS QUO NA ERA ALGORÍTIMICA: CYBERFORDISMO, TAYLORISMO DIGITAL E A PLATAFORMIZAÇÃO DO COMÉRCIO EM PRESIDENTE EPITÁCIO - SP",
+          "autores": "Luis Fernando Regolino dos Anjos Junior; Issis Ferreira"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "A INFLUÊNCIA DO SENTIMENTO DE PERTENCIMENTO NAS DECISÕES DE COMPRA DE JOVENS DE ATÉ 30 ANOS DO INSTITUTO FEDERAL DE SÃO PAULO",
+          "autores": "Aislan de Souza Silva; Giovanna Xavier Martins Penzo Marcon"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "A influência da liderança no desempenho dos colaboradores: um estudo em duas organizações.",
+          "autores": "Lucas Figueiredo da Silva; Matheus Willian dos Santos"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Relato de Experiência sobre o Potencial de Indicação de Procedência para a Cerâmica de Indiana-SP",
+          "autores": "Luis Fernando Regolino dos Anjos Junior; Antonio Marcos Tome"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Projeto de Extensão: Fortalecimento da Agricultura Familiar e Comunidades Vulneráveis em Presidente Epitácio",
+          "autores": "Luis Fernando Regolino dos Anjos Junior; Juliana Barbosa Ribeiro Trevisan"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "INTELIGÊNCIA ARTIFICIAL NA COMPILAÇÃO DE DADOS PARA O REGISTRO DE INDICAÇÃO GEOGRÁFICA CASO DA CERÂMICA DE INDINA SP",
+          "autores": "Luis Fernando Regolino dos Anjos Junior; Rafael Pereira Ferraz; Antonio Marcos Tome"
+        }
+      ]
+    },
+    {
+      "numero": 20,
+      "cabecalho": "Sessão 20: Sala D101",
+      "local": "Sala D101",
+      "mediacao": "Anita Luisa Fregonesi de Moraes",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "Do Cordel ao Fanzine: Saberes Populares, Variação Linguística e Práticas Inclusivas no PIBID",
+          "autores": "Fernanda Porcel da Silva; Maria Luzia da Costa; Gislene Aparecida da Silva Barbosa; Luciana Raquel Alves Lopes Duarte"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Literatura Africana em sala de aula: uma oficina de leitura a partir do poema Motivo de Costa Andrade",
+          "autores": "Dandara Emannuely Silva; Maria Alzira de Souza Santos"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "A Construção da Identidade na Juventude: dramaturgia, audiovisual e diversidade na formação artística",
+          "autores": "Fernanda Porcel da Silv; Isis Ferreira; Luiz Américo Corrêa; Kauany Vitória Pardim Farias"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Entre pontos e experiências: oficinas de escrita Braille como instrumento de inclusão e integração",
+          "autores": "Alexandre F. Curato; Gabriele Franco"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "REESCRITA DE CONTO COMO ESTRATÉGIA PARA O DESENVOLVIMENTO DA APRENDIZAGEM DA ESCRITA",
+          "autores": "Ana Paula de Souza Oliveira; Enoque de Silva Quintans de Souza; Gislene dos Santos Silva; Pedro Augusto Silva Vruck; Heloiza de Souza Moreno; Gislene Aparecida da Silva Barbosa"
+        }
+      ]
+    },
+    {
+      "numero": 21,
+      "cabecalho": "Sessão 21: Sala D102",
+      "local": "Sala D102",
+      "mediacao": "Elaine Sant'Ana Carneiro",
+      "horario": "19h20",
+      "link": null,
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "Diagnóstico e Recomposição de Habilidades em Língua Portuguesa: Contribuições do Pibid/Letras em Disciplina Eletiva",
+          "autores": "Gislene Aparecida da Silva Barbosa; Heloiza de Sousa Moreno; Eliane Santos dos Anjos; Jheniffer Caroline de Souza Leme; Wander Thailon Pinto Vitorino de Oliveira"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Pedras, leituras e escrita de si: uma oficina literária com poemas de Cora Coralina",
+          "autores": "Gislene Aparecida da Silva Barbosa; Luciana Raquel Alves Lopes Duarte; Maria Vitória Lourenço Tsuji dos Santos; Elisangela Santos dos Anjos; Janaina do Nascimento da Silva"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Intervenções Pedagógicas para Recomposição de Habilidades da Língua Portuguesa de Estudantes de 6º e 7º anos - Ensino Fundamental II",
+          "autores": "Marayah Souza de Carvalho; Ruth dos S. S. Quirino; Heloiza de S. Moreno; Gislene Aparecida da S. Barbosa"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Oficina Literária: Quadrilha da Sujeira",
+          "autores": "Giovanna Lima da Cruz; Catarina Valdez dos Santos Gonçalves; Josefina Nair Pereira; Sandra Maria da Silva Santos Rufino"
+        }
+      ]
+    },
+    {
+      "numero": 22,
+      "cabecalho": "Sessão 22: Link da Sala de Videoconferência: meet.google.com/uxw-dasc-rfp",
+      "local": "Link da Sala de Videoconferência: meet.google.com/uxw-dasc-rfp",
+      "mediacao": "Bruna Ramos Marinho",
+      "horario": "19h20",
+      "link": "https://meet.google.com/uxw-dasc-rfp",
+      "trabalhos": [
+        {
+          "horario": "19h20",
+          "titulo": "TECNOLOGIA E PRÁTICA MUSICAL: RECURSOS DIGITAIS E MANUFATURA ADITIVA EM UMA BANDA SINFÔNICA",
+          "autores": "Gabriel Renato Kupper de Morais; Davi Soares Vilar; Emanuel Benedito de Melo"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Banda Sinfônica; Extensão Cultural; Protagonismo Discente",
+          "autores": "Augusto de Oliveira Franceschini; Leandro José Oliveira; Emanuel Benedito de Melo"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "A Prática Pedagógica no Ensino de Instrumentos de Sopro: Relato de Experiência na Banda Sinfônica do IFSP",
+          "autores": "Rebeca Azevedo de Souza; Matheus Brisola Segat"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "ORGANOLOGIA E HISTÓRIA DAS FLAUTAS: DA FLAUTA DE DIVJE BABE À FLAUTA OCIDENTAL DE CONCERTO",
+          "autores": "Emily Maria Pires dos Santos; José Claudio Bispo dos Santos Júnior; Emanuel Benedito de Melo"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "TECNOLOGIA ASSISTIVA E BILINGUISMO: DESENVOLVIMENTO DE UM REPOSITÓRIO VISUAL-LINGUÍSTICO NA PLATAFORMA PIELS PARA ESTUDANTES SURDOS NO ENSINO MÉDIO",
+          "autores": "Alaim Cesar Teles Junior; Klaus S. Junior"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Desenho Universal para a aprendizagem: Uma análise dos Projetos Políticos Pedagógicos da Educação Infantil de Presidente Epitácio-SP",
+          "autores": "Gisele Alves de Sa; Roseneide Maria Batista Cerino"
+        },
+        {
+          "horario": "19h20",
+          "titulo": "Caminhos para a formação continuada de professores de Geografia: contribuições para o fortalecimento do saber docente e aproximação entre Geografia acadêmica e Geografia escolar",
+          "autores": "Gustavo Caíque Pereira Negrão"
+        }
+      ]
+    }
+  ]
+}

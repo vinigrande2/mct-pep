@@ -1,0 +1,1285 @@
+{
+  "evento": "22ª Semana Nacional de Ciência e Tecnologia (SNCT 2025)",
+  "periodo": "15 a 17 de outubro de 2025",
+  "tema": "Planeta Água: a cultura oceânica para enfrentar as mudanças climáticas no meu território",
+  "atividades": [
+    {
+      "id": 161,
+      "titulo": "Noite Literaria",
+      "modalidade": "Oficina",
+      "descricao": "Saral com recital de textos literários diversos, cosplay e concurso de fantasia literária.",
+      "vagas": 120,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2025-10-14",
+          "dataBr": "14/10/2025",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Angela Bonilha Santos",
+        "Maria Alzira de Souza Santos",
+        "Gislene Aparecida da Silva Barbosa"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa",
+        "Maria Alzira de Souza Santos"
+      ]
+    },
+    {
+      "id": 126,
+      "titulo": "Cine África: conversa sobre \"La Petite Vendeuse de Soleil\"",
+      "modalidade": "Roda de Conversa",
+      "descricao": "Fruto da parceria entre o Comitê Lélia Gonzalez (voltado à promoção dos Direitos Humanos,\nIgualdade Étnico-racial e de Gênero do IFSP/PEP) e o Grupo de Pesquisa ERER - decolonialidade e\ncontracolonialidade, a atividade prevê a exposição do curta metragem \"La Petite Vendeuse de Soleil\" e\nposterior debate sobre o mesmo. Escrita e dirigida por Djibril Diop Mambéty, de origem senegalesa, a\nprodução mostra o cotidiano de uma jovem mendiga, paraplégica, que passa a trabalhar nas ruas de Dakar\nvendendo o jornal \"Soleil\". Objetiva-se discutir questões levantadas no filme, tais como: racismo, misoginia,\nexploração econômica, direitos humanos, estereótipos sobre o continente africano e seus moradores, dentre\noutras",
+      "vagas": 30,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "B102 – Brinquedoteca"
+        }
+      ],
+      "ministrantes": [
+        "Leandro Antonio Guirro"
+      ],
+      "responsaveis": [
+        "Leandro Antonio Guirro"
+      ]
+    },
+    {
+      "id": 106,
+      "titulo": "Confecção de Foguetes",
+      "modalidade": "Oficina",
+      "descricao": "A oficina será ofertada para que os alunos possam aprender a confeccionar seus foguetes a serem lançados na competição do dia seguinte.\n\nAtenção: são 20 duplas!  (Inscrever os dois membros da Dupla)\n\nPublico-Alvo: Estudantes dos cursos técnicos integrados ao ensino médio",
+      "vagas": 67,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "B104 – Laboratório de Física"
+        }
+      ],
+      "ministrantes": [
+        "Cléber Aparecido Rocha Dantas",
+        "Maiara da Silva Santos Lima"
+      ],
+      "responsaveis": [
+        "Cléber Aparecido Rocha Dantas",
+        "Maiara da Silva Santos Lima"
+      ]
+    },
+    {
+      "id": 99,
+      "titulo": "Crise climática, restauração de ecossistemas e biomas regionais",
+      "modalidade": "Palestra",
+      "descricao": "A crise climática intensifica os desafios ambientais, exigindo ações urgentes para restaurar\necossistemas e proteger biomas regionais. A recuperação dessas áreas é essencial para a manutenção da\nbiodiversidade e do equilíbrio natural. \n\nPalestrante Bruno Magro",
+      "vagas": 120,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Bruno Magro Rodrigues"
+      ],
+      "responsaveis": [
+        "Verônica Freitas"
+      ]
+    },
+    {
+      "id": 125,
+      "titulo": "Exibição Comentada de \"Epic: The Musical\"",
+      "modalidade": "Minicurso",
+      "descricao": "Nessa atividade explicaremos resumidamente a Odisseia, uma história que se passa na Grécia,\nonde o rei de Ithaca (Odisseu) tenta voltar para sua casa e passa pelas aprovações dos Deuses. Em busca\nde uma didática mais atrativa, apresentaremos um musical (Epic: the musical) que conta essa história com\nmúsicas que se popularizaram no último ano.",
+      "vagas": 40,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "12:00",
+          "sala": "B110 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Ana Luiza de Souza Miranda",
+        "Érika Fernanda Ferreira Dos Santos"
+      ],
+      "responsaveis": [
+        "Maicon Jose Fortunato"
+      ]
+    },
+    {
+      "id": 128,
+      "titulo": "Introdução ao Google Firebase e Desenvolvimento de um Web App",
+      "modalidade": "Minicurso",
+      "descricao": "O minicurso “Introdução ao Google Firebase e Desenvolvimento de um Web App” tem como\nobjetivo apresentar, de forma prática, o uso do Firebase Realtime Database para integração de dados em\ntempo real, a utilização do Framework Ionic para criação de interfaces responsivas e a publicação do projeto\npor meio do Surge.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "13:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Henrique Freitas Lopes",
+        "Guilherme Camara Santos",
+        "João Guilherme Doescher Pereira"
+      ],
+      "responsaveis": [
+        "César Alberto da Silva",
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 127,
+      "titulo": "Luz, câmera e equação",
+      "modalidade": "Roda de Conversa",
+      "descricao": "As meninas nas exatas apresentarão um filme que fala sobre as irmãs Jo (Saoirse Ronan), Beth\n(Eliza Scanlen), Meg (Emma Watson) e Amy (Florence Pugh) que amadurecem na virada da adolescência\npara a vida adulta enquanto os Estados Unidos atravessam a Guerra Civil. Com personalidades\ncompletamente diferentes, elas enfrentam os desafios de crescer unidas pelo amor que nutrem umas pelas\noutras, além disso o filme retrata como a história da mulher na sociedade está atrelada ao moralismo de\ndiferentes épocas",
+      "vagas": 20,
+      "cargaHorariaMin": 210,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "12:30",
+          "sala": "B109 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Leticia Souza Lemos",
+        "Larissa Faria da Silva",
+        "Millena Costa Dos Santos"
+      ],
+      "responsaveis": [
+        "Larissa Faria da Silva",
+        "Leticia Souza Lemos",
+        "Millena Costa Dos Santos"
+      ]
+    },
+    {
+      "id": 91,
+      "titulo": "Notion: Integrações, Scripts e Gestão de Projetos para programadores",
+      "modalidade": "Minicurso",
+      "descricao": "Minicurso básico sobre o sobre ferramenta notion com foco em funcionalidades pertinentes para programadores e estudantes",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "13:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Luana Satiro Sakai",
+        "Karina Lemes Bombonato",
+        "Larissa Biliazzi"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 146,
+      "titulo": "Saúde mental: muito além do “tá tudo bem”",
+      "modalidade": "Oficina",
+      "descricao": "sta oficina busca promover um espaço de diálogo e reflexão sobre saúde mental, para além das respostas automáticas e superficiais do cotidiano. Por meio de dinâmicas interativas, os estudantes serão convidados a reconhecer sentimentos, compreender a importância do autocuidado e identificar estratégias para lidar com as pressões da vida diária. O objetivo é desconstruir o estigma em torno do tema de que saúde mental está relacionada com depressão e ansiedade.\n\nPúblico: estudantes dos cursos técnicos integrados ao ensino médio",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "A201 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Ana Paula de Souza Oliveira"
+      ],
+      "responsaveis": [
+        "Ana Paula de Souza Oliveira"
+      ]
+    },
+    {
+      "id": 129,
+      "titulo": "Fotografia profissional esportiva",
+      "modalidade": "Oficina",
+      "descricao": "Oficina de fotografia que tem como objetivo apresentar aspectos da profissão, compartilhar\ntécnicas e truques úteis, além de oferecer uma introdução à fotografia esportiva.",
+      "vagas": 30,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "11:00",
+          "fim": "11:30",
+          "sala": "B103 – Laboratório de Inovação"
+        },
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "11:30",
+          "fim": "12:30",
+          "sala": "C104 – Ginásio Poliesportivo"
+        }
+      ],
+      "ministrantes": [
+        "Witany Gabriel Firmino de Souza",
+        "Arthur Gust Rachel"
+      ],
+      "responsaveis": [
+        "José Ricardo Silva"
+      ]
+    },
+    {
+      "id": 132,
+      "titulo": "Café coletivo - Apresentação das ações realizadas pelo Coletivo Alteridades",
+      "modalidade": "Roda de Conversa",
+      "descricao": "O café coletivo será uma mostra dos trabalhos realizados pelo projeto de ensino em\nfilosofia: Coletivo Alteridades. O objetivo é socializar as experiências realizadas durante o ano de 2025 .",
+      "vagas": 20,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "B103 – Laboratório de Inovação"
+        }
+      ],
+      "ministrantes": [
+        "Claryssa Calado Pesqueira"
+      ],
+      "responsaveis": [
+        "Maicon Jose Fortunato"
+      ]
+    },
+    {
+      "id": 130,
+      "titulo": "Corpo em Cena: Oficina de Improviso e Mímica",
+      "modalidade": "Oficina",
+      "descricao": "Nesta oficina, os participantes serão convidados a explorar todo o potencial expressivo do\ncorpo, utilizando o improviso e a mímica como ferramentas para contar histórias, transmitir emoções e\ncriar cenas marcantes — tudo sem depender das palavras. Serão propostos exercícios dinâmicos de\naquecimento corporal, jogos teatrais e práticas criativas que desenvolvem a percepção, a escuta, a\ncriatividade e a presença cênica. Através do improviso, os participantes aprenderão a criar narrativas\nespontâneas, enquanto a mímica os conduzirá ao universo da comunicação não verbal, trabalhando\npostura, gestos, ritmo e coordenação. Destinada a iniciantes e também a quem já possui alguma\nexperiência artística, a oficina proporciona um espaço seguro e divertido para experimen tar, errar, ousar\ne se expressar livremente. O objetivo é potencializar a confiança, a expressividade e a conexão entre\ncorpo e imaginação, resultando em apresentações mais vivas e impactantes.",
+      "vagas": 30,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "E102 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Fernanda Porcel"
+      ],
+      "responsaveis": [
+        "Fernanda Porcel"
+      ]
+    },
+    {
+      "id": 131,
+      "titulo": "Histórias Enigmáticas: Desvendando segredos e treinando raciocínios",
+      "modalidade": "Oficina",
+      "descricao": "Nessa atividade será trabalhado o jogo \"Histórias Enigmáticas\", que consiste em um baralho\nde cartas contendo 50 histórias de raciocínio dedutivo onde o objetivo é solucionar enigmas misteriosos.\nUm jogador, o narrador, descreve uma parte de uma história enigmática, enquanto os outros participantes\nfazem perguntas que só podem ser respondidas com \"sim\" ou \"não\". Através desse processo de\neliminação, o grupo tenta reconstruir a história completa e chegar à solução do mistério.",
+      "vagas": 20,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "14:00",
+          "fim": "15:00",
+          "sala": "B110 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Arthur Gomes Ferreira",
+        "Jeferson Kauã Santana Pereira",
+        "Ana Luiza de Souza Miranda"
+      ],
+      "responsaveis": [
+        "Fabricio Fernandes Alves",
+        "Enio Freire de Paula"
+      ]
+    },
+    {
+      "id": 93,
+      "titulo": "Introdução a Ciência de Dados com Python",
+      "modalidade": "Minicurso",
+      "descricao": "Este minicurso apresenta uma introdução prática à Ciência de Dados utilizando Python e o ambiente Jupyter. Com foco na etapa essencial de pré-processamento, exploramos como usar as bibliotecas pandas, numpy e scikit-learn para preparar dados brutos para análise e modelagem.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Breno Wille Bezerra Correia",
+        "Willian Silva Doneda"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 92,
+      "titulo": "Introdução a Gamemaker Studio 2",
+      "modalidade": "Minicurso",
+      "descricao": "Apresentação da Game engine Game maker Studio 2 e criação de um jogo de plataforma básico.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Lenny Cesar Barbosa Reis",
+        "Enzo Gabriel Rosa"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 134,
+      "titulo": "“Lélia Gonzalez e Sueli Carneiro”: uma reflexão sobre as lutas e resistências da mulher negra",
+      "modalidade": "Roda de Conversa",
+      "descricao": "rata-se de uma roda de conversa organizada pelo Grupo de Pesquisa Educação Para as\nRelações Étnico-Raciais, Decolonialidade e Contracolonialidade, apoiado pelo Comitê de Direitos\nHumanos, na qual serão desenvolvidas reflexões sobre as questões sociais, históricas e epistemológicas\nque envolvem a subjetividade da mulher negra no contexto brasileiro, a partir dos textos “Racismo e\nSexismo na Sociedade Brasileira”, de Lélia Gonzalez, e “A Construção do Outro como não -ser como\nFundamento do Ser”, de Aparecida Sueli Carneiro.",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "sala": "B109 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Lincoln Menezes de França"
+      ],
+      "responsaveis": [
+        "Lincoln Menezes de França"
+      ]
+    },
+    {
+      "id": 151,
+      "titulo": "(In)visibilidade étnico-racial na cultura audiovisual",
+      "modalidade": "Roda de Conversa",
+      "descricao": "A atividade compõe um projeto de extensão em desenvolvimento sobre a invisibilidade étnico-racial. Será promovido um cine debate, logo após assistirmos os documentários Cores e Botas (2010) e Vista minha Pele (2003), com o intuito de refletir sobre o impacto que essas produções exercem sobre a sociedade.",
+      "vagas": 30,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "20:30",
+          "sala": "B105 – Laboratório de Edificações"
+        }
+      ],
+      "ministrantes": [
+        "Samara Esthefany Nogueira Dos Santos",
+        "Yasmin Schio Rodrigues do Nascimento",
+        "Josemeire de Souza Pierre",
+        "João Pedro Teles Cardoso",
+        "Emily Sthefany Rodrigues Guimaraes Silva Simões"
+      ],
+      "responsaveis": [
+        "Aline Pereira Lima"
+      ]
+    },
+    {
+      "id": 150,
+      "titulo": "(PALESTRA CANCELADA) A educação e o óbvio: integrando a escola à natureza",
+      "modalidade": "Palestra",
+      "descricao": "Realizada no CONEDU22, Bett Londres e em na Bett Ásia, na área Sponsor, esta palestra é voltada para gestores educacionais, professores e estudantes de licenciatura. O palestrante desmistifica a ideia de que uma escola só é capaz de inovar por meio do uso de grandes tecnologias, ferramentas disruptivas e novíssimas metodologias. Durante a atividade, Rafael Mansur passeia por 3 histórias que se entrelaçam e demonstram que hoje, na forma em que a educação tem caminhado, inovar é mais simples que imaginamos. A atividade cria sentido ao amarrar como uma integração com a natureza é, hoje, o óbvio e como ser bem feito.\n\nPalestrante: Rafael Soares Mansur\nPublico- Alvo: estudantes dos cursos de Licenciatura em Pedagogia e Letras",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B110 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Maria Alzira de Souza Santos"
+      ],
+      "responsaveis": [
+        "Maria Alzira de Souza Santos"
+      ]
+    },
+    {
+      "id": 149,
+      "titulo": "(PALESTRA CANCELADA) Mapeamento de áreas úmidas",
+      "modalidade": "Palestra",
+      "descricao": "A palestra apresenta o projeto “Água para o Futuro”, uma iniciativa criada em 2015 diante da preocupação com a degradação das nascentes e o risco de crise hídrica. O objetivo central é proteger e recuperar essas áreas para garantir a segurança hídrica e o abastecimento de água potável para as presentes e futuras gerações. A exposição aborda a importância legal e ambiental da preservação, o trabalho da equipe multidisciplinar na caracterização das nascentes e dos danos ambientais, além do uso de tecnologia como drones, geoprocessamento e plataformas digitais que permitem transparência e interação com a sociedade. Também são destacados os resultados já alcançados, como centenas de nascentes em recuperação, prêmios recebidos e a expansão das ações em diversos municípios, reforçando o compromisso do projeto com a sustentabilidade e a defesa dos direitos fundamentais.\n\nPalestrante: Stela Rosa Amaral Gonçalves",
+      "vagas": 40,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "20:30",
+          "sala": "B109 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Thiago Statella"
+      ],
+      "responsaveis": [
+        "Thiago Statella"
+      ]
+    },
+    {
+      "id": 111,
+      "titulo": "A violência no contexto escolar",
+      "modalidade": "Palestra",
+      "descricao": "Considerando que a violência é um fenômeno social, há necessidade de se pensar em formas de controle, assumindo a escola um papel fundamental diante deste contexto. A partir desta constatação, analisa-se o que a escola pode fazer em face da violência para depois, analisar a Lei n. 14.811/2024 que trata das medidas de proteção à criança e ao adolescente contra a violência nos estabelecimentos educacionais. Para finalizar, haverá a discussão no tema Bullying.\n\nConvidado: Luiz Antônio Miguel Ferreira\nPúblico Alvo: Estudantes do curso de Licenciatura em Pedagogia",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B103 – Laboratório de Inovação"
+        }
+      ],
+      "ministrantes": [
+        "Luiz Antonio Miguel Ferreira"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 119,
+      "titulo": "Automação Residencial: Entre a Tecnologia e o Designer de Ambientes",
+      "modalidade": "Palestra",
+      "descricao": "A palestra possui como objetivo abordar a automação residencial, desde a Tecnologia até o Designer de Ambientes.\n\nTrata-se de atividade pertencente ao Workshop em parceria do IFSP com a Associação de Engenheiros de Presidente Epitácio",
+      "vagas": 120,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Bruno do Vale Silva"
+      ],
+      "responsaveis": [
+        "Bruno do Vale Silva"
+      ]
+    },
+    {
+      "id": 118,
+      "titulo": "Mentalidade de Liderança",
+      "modalidade": "Palestra",
+      "descricao": "O palestrante abordará o mindset necessário para um profissional liderar equipes no século XXI.\n\nConvidado: Jeferson Malaguti",
+      "vagas": 100,
+      "cargaHorariaMin": 150,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "21:30",
+          "sala": "B107 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Paulo Roberto Rosa"
+      ],
+      "responsaveis": [
+        "Paulo Roberto Rosa"
+      ]
+    },
+    {
+      "id": 109,
+      "titulo": "O processo lúdico na aprendizagem",
+      "modalidade": "Palestra",
+      "descricao": "A palestra aborda como a brincadeira pode ser fundamental para o desenvolvimento, desde crianças até grupos formados por jovens e adultos, levando a aprendizagem para além da sala de aula.\n\nConvidado Externo: Greicy Hellen Cardoso Muraro\nPúblico-Alvo: Estudantes do curso de Licenciatura em Pedagogia",
+      "vagas": 40,
+      "cargaHorariaMin": 150,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "21:30",
+          "sala": "B102 – Brinquedoteca"
+        }
+      ],
+      "ministrantes": [
+        "Greicy Hellen Cardoso Muraro"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 110,
+      "titulo": "Oceano: um mundo a ser descoberto na educação",
+      "modalidade": "Palestra",
+      "descricao": "A palestra apresentará a importância do oceano para a vida no planeta e os princípios da Cultura Oceânica, destacando sua inserção na educação e sua relação com os Objetivos do Desenvolvimento Sustentável. Serão discutidas propostas pedagógicas que favorecem a sensibilização e o engajamento dos estudantes na conservação marinha.\n\n\nConvidada: Karine Soares Oliveira\nPublico-Alvo: Estudantes do curso de Licenciatura em Pedagogia",
+      "vagas": 40,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B104 – Laboratório de Física"
+        }
+      ],
+      "ministrantes": [
+        "Karine Soares de Oliveira"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 159,
+      "titulo": "Oficina APAE: Traços e cores que contam histórias",
+      "modalidade": "Oficina",
+      "descricao": "Apresentar o trabalho realizado com os alunos da APAE através das aulas de arte com objetivo de promover a expressão artística e ampliar as possibilidades de comunicação, socialização e desenvolvimento cognitivo por meio da arte. Como resultado, os alunos construíram obras que expressam suas percepções, emoções e imaginação. Essa experiencia evidenciou a arte como recurso pedagógico inclusivo, capaz de favorecer o desenvolvimento global, a autoestima e a inserção social dos participantes. \nDesta forma, esta oficina e amostra de trabalho, configura-se como exemplo de pratica pedagógica que alia aprendizagem, expressão e inclusão, podendo inspirar outras ações educativas em contextos de educação especial e inclusiva.\nOs participantes terão a oportunidade de conhecer o trabalho e interagir com os alunos protagonistas deste trabalho.\n\nMinistrante: Amanda Vieira Dutra e Márcia Nic",
+      "vagas": 30,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "19:00",
+          "fim": "20:00",
+          "sala": "B108 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Marcia Nicolau Pereira",
+        "Amanda Vieira Dutra"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 120,
+      "titulo": "Realidade Aumentada e Impressão 3D na Engenharia e Design de Interiores e Sustentabilidade",
+      "modalidade": "Mesa Redonda",
+      "descricao": "\"Mesa redonda com os temas: Realidade Aumentada e Impressão 3D na Engenharia e Design\nde Interiores e Sustentabilidade e Eficiência Energética noSetor do Agronegócio\"",
+      "vagas": 100,
+      "cargaHorariaMin": 90,
+      "horarios": [
+        {
+          "data": "2025-10-15",
+          "dataBr": "15/10/2025",
+          "inicio": "21:00",
+          "fim": "22:30",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Bruno do Vale Silva"
+      ],
+      "responsaveis": [
+        "Bruno do Vale Silva"
+      ]
+    },
+    {
+      "id": 135,
+      "titulo": "Matemática Recreativa: desafios com a Torre de Hanói",
+      "modalidade": "Oficina",
+      "descricao": "Nessa atividade será trabalhado a Torre de Hanói, um quebra-cabeça clássico, onde o objetivo\né mover todos os discos de uma haste para outra no menor número de movimentos possíveis, tentando\ndescobrir a fórmula para a resolução.",
+      "vagas": 20,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "07:10",
+          "fim": "08:10",
+          "sala": "B110 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Jeferson Kauã Santana Pereira",
+        "Ana Luiza de Souza Miranda",
+        "Arthur Gomes Ferreira"
+      ],
+      "responsaveis": [
+        "Fabricio Fernandes Alves"
+      ]
+    },
+    {
+      "id": 107,
+      "titulo": "Competição de lançamento de foguetes de garrafas PETs",
+      "modalidade": "Oficina",
+      "descricao": "As duplas inscritas lançarão seus foguetes de garrafas PETs, construídos na oficina do anterior e os vencedores serão aqueles que alcançarem a maior distância e/ou o alvo pré definido. \n\nLocal: atrás do bloco E .  (Inscrever os dois membros da Dupla)\n\nAs duplas inscritas lançarão seus foguetes de garrafas PETs, construídos na oficina do anterior e os vencedores serão aqueles que alcançarem a maior distância e/ou o alvo pré definido.\n\nPublico-Alvo: Estudantes dos cursos técnicos integrados ao ensino médio",
+      "vagas": 67,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "sala": "EXT2 – Atividade Externa"
+        }
+      ],
+      "ministrantes": [
+        "Maiara da Silva Santos Lima",
+        "Cléber Aparecido Rocha Dantas"
+      ],
+      "responsaveis": [
+        "Cléber Aparecido Rocha Dantas",
+        "Maiara da Silva Santos Lima"
+      ]
+    },
+    {
+      "id": 95,
+      "titulo": "Estrutura de Dados em C",
+      "modalidade": "Minicurso",
+      "descricao": "O minicurso será voltado para o reforço em conhecimentos sobre estruturas de dados.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A106 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Breno Wille Bezerra Correia",
+        "Welinton Fernando Dos Santos"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 94,
+      "titulo": "Introdução à Modelagem de Dados",
+      "modalidade": "Minicurso",
+      "descricao": "Este minicurso foi desenhado para fornecer uma base sólida e abrangente sobre a fundamental disciplina de modelagem de dados. Partindo dos conceitos mais elementares, os participantes serão guiados através de uma jornada de aprendizado que culminará na aplicação prática dos conhecimentos adquiridos, com a possibilidade de iniciar a construção de um banco de dados real.",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Lucas Rodrigues Romao",
+        "Tobias Rafael da Silva Rosa"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 101,
+      "titulo": "Criptografia: a arte de esconder e de resolver mensagens",
+      "modalidade": "Oficina",
+      "descricao": "Este trabalho tem como objetivo compartilhar o estudo realizado em um projeto de pesquisa\nsobre criptografia aplicada no Ensino Médio. São incluídos aspectos históricos, matemáticos e finalidades\ndo processo de criptografar. Simultaneamente, foram encontradas questões de olimpíadas, realizadas pelos\nestudantes da instituição, que apresentaram o conteúdo estudado, com o intuito de serem resolvidas durante\na oficina. Por fim, uma atividade prática será desenvolvida, enriquecendo o conhecimento dos alunos no\ndecorrer da apresentação\n\nPúblico: estudantes dos cursos técnicos integrados ao ensino médio",
+      "vagas": 15,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "B104 – Laboratório de Física"
+        }
+      ],
+      "ministrantes": [
+        "Livia Maria Pereira de Almeida",
+        "Natalia Dos Santos Oliveira"
+      ],
+      "responsaveis": [
+        "Fabricio Fernandes Alves"
+      ]
+    },
+    {
+      "id": 100,
+      "titulo": "Cultura oceânica distante do litoral: a relação entre sociedade e oceano para além da praia!",
+      "modalidade": "Palestra",
+      "descricao": "Refletir sobre o oceano como principal regulador do clima, da atmosfera, parte essencial da\nhistória (navegação como poder, como prisão, como recurso para sobreviver), essencial na geopolítica, parte\nda arte, literatura.\n\nPalestrante: Sara Regina Sampaio de Pontes",
+      "vagas": 120,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Sara Regina Sampaio de Pontes"
+      ],
+      "responsaveis": [
+        "Diego Soares Carvalho"
+      ]
+    },
+    {
+      "id": 152,
+      "titulo": "Luz, câmera e equação",
+      "modalidade": "Roda de Conversa",
+      "descricao": "As meninas nas exatas apresentarão um filme que fala sobre as irmãs Jo (Saoirse Ronan), Beth (Eliza Scanlen), Meg (Emma Watson) e Amy (Florence Pugh) que amadurecem na virada da adolescência para a vida adulta enquanto os Estados Unidos atravessam a Guerra Civil. Com personalidades completamente diferentes, elas enfrentam os desafios de crescer unidas pelo amor que nutrem umas pelas outras, além disso o filme retrata como a história da mulher na sociedade está atrelada ao moralismo de diferentes épocas.",
+      "vagas": 20,
+      "cargaHorariaMin": 210,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "09:00",
+          "fim": "13:00",
+          "sala": "B103 – Laboratório de Inovação"
+        }
+      ],
+      "ministrantes": [
+        "Millena Costa Dos Santos",
+        "Larissa Faria da Silva",
+        "Leticia Souza Lemos"
+      ],
+      "responsaveis": [
+        "Larissa Faria da Silva",
+        "Leticia Souza Lemos",
+        "Millena Costa Dos Santos"
+      ]
+    },
+    {
+      "id": 136,
+      "titulo": "ReCria",
+      "modalidade": "Oficina",
+      "descricao": "Oficina com materiais recicláveis para incentivar e conscientizar a respeito do descarte de lixo\nno campus e fora dele.",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "B105 – Laboratório de Edificações"
+        }
+      ],
+      "ministrantes": [
+        "Clara Gama Durigan",
+        "Mateus Cavalcante Tesima",
+        "Kauany Vitória Pardim Farias"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 121,
+      "titulo": "Engenharia e Inovação: Como Transformar Ideias em Startups",
+      "modalidade": "Palestra",
+      "descricao": "\"Palestra com o tema Engenharia e Inovação: Como Transformar Ideias em\nStartups\"",
+      "vagas": 120,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "14:00",
+          "fim": "15:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Breno Wille Bezerra Correia"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 96,
+      "titulo": "Introdução ao Front-End: HTML, CSS + Javascript",
+      "modalidade": "Minicurso",
+      "descricao": "Nesse minicurso, os alunos irão aprender o básico sobre HTML e CSS juntamente com Javascript. A ideia é passar o conhecimento sobre essas linguagens muito utilizadas na programação, mas também unir os conceitos que os alunos do 1° ano do TII estão aprendendo separadamente, para mostrar como essas linguagens funcionam juntas na prática, com um projeto simples que será desenvolvido durante o minicurso.\n\nPúblico: estudantes dos cursos Técnico Integrado em Informática e Bacharelado em Ciência da Computação",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "A205 – Laboratório de Informática"
+        }
+      ],
+      "ministrantes": [
+        "Tiago Saraiva"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 102,
+      "titulo": "TRIF-PEP (Torneio de Robótica)",
+      "modalidade": "Oficina",
+      "descricao": "Torneio de robótica, baseado nas regras da competição estadual. Modalidade segue linha,\nperseguidor, busca e resgate, sumô RC (500g e 1kg) e sumô autônom",
+      "vagas": 200,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "C104 – Ginásio Poliesportivo"
+        }
+      ],
+      "ministrantes": [
+        "Charles de Souza Silva",
+        "Rhayane Lozano Silva",
+        "Leonardo Ataide Carniato"
+      ],
+      "responsaveis": [
+        "Willians França Leite"
+      ]
+    },
+    {
+      "id": 133,
+      "titulo": "Uma reflexão sobre violência de gênero",
+      "modalidade": "Roda de Conversa",
+      "descricao": "O cine debate proposto tem por objetivo discutir a violência de gênero através da análise do\nfilme escolhido",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "B107 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "João Guilherme Doescher Pereira",
+        "Claryssa Calado Pesqueira"
+      ],
+      "responsaveis": [
+        "Fernanda Neves Iadocicco"
+      ]
+    },
+    {
+      "id": 122,
+      "titulo": "Desafios e Oportunidades na Integração de Engenharia e Design",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Mesa redonda com discussão sobre os Desafios e Oportunidades na Integração de Engenharia e Design\n\nPúblico: estudantes dos cursos Técnico em Edificações Integrado ao ensino médio; cursos técnicos concomitantes/subsequentes em Design de Interiores, Edificações e Sistema de Energia Renovável e Bacharelado em Engenharia Elétrica; além do público externo: engenheiros, arquitetos e demais profissionais da área da construção civil",
+      "vagas": 120,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "15:00",
+          "fim": "17:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Thiago Statella"
+      ],
+      "responsaveis": [
+        "Thiago Statella"
+      ]
+    },
+    {
+      "id": 123,
+      "titulo": "Materiais e Tecnologias do Futuro para Ambientes Inteligentes",
+      "modalidade": "Palestra",
+      "descricao": "\"Palestra com o tema Materiais e Tecnologias do Futuro para\nAmbientes Inteligentes\"\n\núblico: estudantes dos cursos Técnico em Edificações Integrado ao ensino médio; cursos técnicos concomitantes/subsequentes em Design de Interiores, Edificações e Sistema de Energia Renovável e Bacharelado em Engenharia Elétrica; além do público externo: engenheiros, arquitetos e demais profissionais da área da construção civil.",
+      "vagas": 120,
+      "cargaHorariaMin": 60,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "17:00",
+          "fim": "18:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Fabrícia Mitiko Ikuta"
+      ],
+      "responsaveis": [
+        "Fabrícia Mitiko Ikuta"
+      ]
+    },
+    {
+      "id": 155,
+      "titulo": "(PALESTRA CANCELADA) O clima das cidades e as mudanças climáticas",
+      "modalidade": "Palestra",
+      "descricao": "PALESTRA FOI CANCELADA.",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B109 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Tamara de Lima"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 160,
+      "titulo": "Corpo em Cena: Oficina de Improviso e Mímica",
+      "modalidade": "Oficina",
+      "descricao": "Nesta oficina, os participantes serão convidados a explorar todo o potencial expressivo do\ncorpo, utilizando o improviso e a mímica como ferramentas para contar histórias, transmitir emoções e\ncriar cenas marcantes — tudo sem depender das palavras. Serão propostos exercícios dinâmicos de\naquecimento corporal, jogos teatrais e práticas criativas que desenvolvem a percepção, a escuta, a\ncriatividade e a presença cênica. Através do improviso, os participantes aprenderão a criar narrativas\nespontâneas, enquanto a mímica os conduzirá ao universo da comunicação não verbal, trabalhando\npostura, gestos, ritmo e coordenação. Destinada a iniciantes e também a quem já possui alguma\nexperiência artística, a oficina proporciona um espaço seguro e divertido para experimen tar, errar, ousar\ne se expressar livremente. O objetivo é potencializar a confiança, a expressividade e a conexão entre\ncorpo e imaginação, resultando em apresentações mais vivas e impactantes.",
+      "vagas": 30,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "A201 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Fernanda Porcel"
+      ],
+      "responsaveis": [
+        "Fernanda Porcel"
+      ]
+    },
+    {
+      "id": 156,
+      "titulo": "Desafios com palitos! Uma oficina de pensamento geométrico",
+      "modalidade": "Oficina",
+      "descricao": "Nessa oficina discutiremos atividades com o uso de materiais manipuláveis, entre eles, palitos de fósforo, com o objetivo de socializar alternativas pedagógicas para as futuras(os) pedagogas(os) trabalharem ações promotoras do pensamento geométrico com estudantes dos Anos Iniciais.\n\nPúblico: estudantes do curso de Licenciatura em Pedagogia",
+      "vagas": 20,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B102 – Brinquedoteca"
+        }
+      ],
+      "ministrantes": [
+        "Giovanna de Souza Galiani Garbulha",
+        "Arthur Gomes Ferreira"
+      ],
+      "responsaveis": [
+        "Enio Freire de Paula",
+        "Fabricio Fernandes Alves"
+      ]
+    },
+    {
+      "id": 117,
+      "titulo": "Direito Digital e os desafios da nova era: navegando entre a lei, a ética e a tecnologia",
+      "modalidade": "Palestra",
+      "descricao": "O palestrante percorrerá diversas temáticas importantes na área do Direito Digital e relevantes para os profissionais na era da revolução digital.\n\nPalestrante: Leandro Martins\nConvidado: Leandro Martins Alves",
+      "vagas": 100,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B107 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Leandro Martins Alves"
+      ],
+      "responsaveis": [
+        "Paulo Roberto Rosa"
+      ]
+    },
+    {
+      "id": 105,
+      "titulo": "Do plantio ao produto acabado: Madeira, Celulose e Papel (Bracell)",
+      "modalidade": "Palestra",
+      "descricao": "A palestra tem o objetivo apresentar um panorama do setor de papel e celulose, o emprego de novas tecnologias, operações florestais sustentáveis, bem como as oportunidades e carreiras que surgem nesse mercado.\n\nPalestrante: Guilherme Gooda",
+      "vagas": 120,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B106 – Auditório"
+        }
+      ],
+      "ministrantes": [
+        "Greicy Hellen Cardoso Muraro"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 113,
+      "titulo": "Do Texto à Expressão (transição da leitura para a criação)",
+      "modalidade": "Oficina",
+      "descricao": "Visto como o processo de apropriação da literatura como linguagem, o letramento literário é um ato contínuo e em movimento onde se desenvolvem a habilidades para ler, compreender e se envolver em textos literários desde muito cedo. O processo Visa formar leitores críticos e criativos, capazes de compreender a natureza e as funções da linguagem literária. A presente oficina tem como objetivo apresentar/ vivenciar possibilidades de desenvolvimento do letramento literário na educação infantil.\nConvidados Fernanda do Ceu Paulo Cardoso Pereira, Rejane Varreira e estudantes do PIBID",
+      "vagas": 30,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "20:00",
+          "sala": "E102 – Sala de Aula"
+        },
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "20:00",
+          "fim": "21:00",
+          "sala": "E103 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Gislene Aparecida da Silva Barbosa"
+      ],
+      "responsaveis": [
+        "Gislene Aparecida da Silva Barbosa"
+      ]
+    },
+    {
+      "id": 112,
+      "titulo": "Leitura, escrita e musicalização com ênfase nos gêneros textuais",
+      "modalidade": "Oficina",
+      "descricao": "Ao longo das atividades da oficina, serão trabalhados a leitura e escrita em diálogo com a musicalização, por meio de cantigas de roda, rimas, trava línguas, entre outros, favorecendo a oralidade, a expressão e a criatividade. O encontro será concluído reforçando a vivência de diversos gêneros textuais integrados á leitura, a escrita e a música.\n\nConvidado: Maiara dos Santos Barbosa Vezetiv",
+      "vagas": 40,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "B103 – Laboratório de Inovação"
+        }
+      ],
+      "ministrantes": [
+        "Aline Pereira Lima"
+      ],
+      "responsaveis": [
+        "Aline Pereira Lima"
+      ]
+    },
+    {
+      "id": 124,
+      "titulo": "Tendências e desafios na área de edificações e design de interiores",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Mesa redonda com participação de profissionais da área\n\nPúblico: estudantes dos cursos Técnico em Edificações Integrado ao ensino médio; cursos técnicos concomitantes/subsequentes em Design de Interiores e Edificações",
+      "vagas": 40,
+      "cargaHorariaMin": 180,
+      "horarios": [
+        {
+          "data": "2025-10-16",
+          "dataBr": "16/10/2025",
+          "inicio": "19:00",
+          "fim": "22:00",
+          "sala": "B110 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "Verônica Freitas"
+      ],
+      "responsaveis": [
+        "Verônica Freitas"
+      ]
+    },
+    {
+      "id": 165,
+      "titulo": "Sessão de apresentação de trabalhos - Mostra Científica, Cultural e Tecnológica",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Sessão de apresentação de trabalhos (resumos expandidos) nas modalidades de ensino, pesquisa e extensão.",
+      "vagas": 500,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-17",
+          "dataBr": "17/10/2025",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "sala": "EXT2 – Atividade Externa"
+        }
+      ],
+      "ministrantes": [
+        "Tamara de Lima"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 166,
+      "titulo": "Sessão de apresentação de trabalhos - Mostra Científica, Cultural e Tecnológica",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Sessão de apresentação de trabalhos (resumos expandidos) nas modalidades de ensino, pesquisa e extensão.",
+      "vagas": 500,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-17",
+          "dataBr": "17/10/2025",
+          "inicio": "11:00",
+          "fim": "13:00",
+          "sala": "EXT2 – Atividade Externa"
+        }
+      ],
+      "ministrantes": [
+        "Tamara de Lima"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 97,
+      "titulo": "Maratona de Programação parte 2: A Revolta de Python",
+      "modalidade": "Minicurso",
+      "descricao": "Minicurso destinado a realização da maratona de programação, evento este, tradicional para o Instituto Federal, que ano após ano, vem se reafirmando na Semana da Computação e na Semana Nacional de Ciência e Tecnologia. Focado no desenvolvimento técnico computacional e no raciocínio lógico. \n\nDEVEM SE INSCREVER OS DOIS PARTICIPANTES DA DUPLA",
+      "vagas": 40,
+      "cargaHorariaMin": 240,
+      "horarios": [
+        {
+          "data": "2025-10-17",
+          "dataBr": "17/10/2025",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "sala": "D104 – Sala de Aula"
+        }
+      ],
+      "ministrantes": [
+        "João Pedro Soares da Franca",
+        "Guilherme Moraes da Silva"
+      ],
+      "responsaveis": [
+        "Vilson Francisco Maziero"
+      ]
+    },
+    {
+      "id": 167,
+      "titulo": "Sessão de apresentação de trabalhos - Mostra Científica, Cultural e Tecnológica",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Sessão de apresentação de trabalhos (resumos expandidos) nas modalidades de ensino, pesquisa e extensão.",
+      "vagas": 500,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-17",
+          "dataBr": "17/10/2025",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "sala": "EXT2 – Atividade Externa"
+        }
+      ],
+      "ministrantes": [
+        "Tamara de Lima"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    },
+    {
+      "id": 168,
+      "titulo": "Sessão de apresentação de trabalhos - Mostra Científica, Cultural e Tecnológica",
+      "modalidade": "Mesa Redonda",
+      "descricao": "Sessão de apresentação de trabalhos (resumos expandidos) nas modalidades de ensino, pesquisa e extensão.",
+      "vagas": 500,
+      "cargaHorariaMin": 120,
+      "horarios": [
+        {
+          "data": "2025-10-17",
+          "dataBr": "17/10/2025",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "sala": "EXT2 – Atividade Externa"
+        }
+      ],
+      "ministrantes": [
+        "Tamara de Lima"
+      ],
+      "responsaveis": [
+        "Tamara de Lima"
+      ]
+    }
+  ]
+}
